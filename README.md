@@ -137,7 +137,7 @@ The key design choice was to constrain business actions in the state graph while
 
 ## Technical limitations
 
-The matching demonstration uses **55 synthetic profiles**; ranking has not been validated on a large live business dataset. Optional graph ranking, BASS shadow scoring, and anomaly screening are experimental and disabled in the example configuration. Generated legal text needs qualified review. Model weights and the curated corpus are excluded from this public repository pending rights review.
+The matching demonstration uses **55 synthetic profiles**; ranking has not been validated on a large live business dataset. Optional graph ranking, BASS shadow scoring, and anomaly screening are experimental and disabled in the example configuration. Generated legal text needs qualified review. Model weights and the curated corpus are kept outside this source repository; full local execution requires the separate runtime assets.
 
 ## Future improvements
 
