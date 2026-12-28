@@ -1,45 +1,135 @@
 # Partenariat Intelligent
 
-**AI-assisted partnership discovery for Moroccan businesses**
+**A human-guided AI workflow for finding business partners and drafting supporting documents in Morocco.** A French-language assistant turns a partnership need into structured requirements, retrieves candidate companies, and prepares source-backed document drafts for review.
 
-I built a working prototype that helps a business describe a partnership need, find relevant candidate companies, and draft supporting documents. It is designed as decision support: people review the matches and generated legal drafts before making any decision.
+![Offer workspace with a guided conversation and offer summary](docs/screenshots/offer-workspace.png)
 
-## What the prototype does
+*Real offer-workspace capture from the project's prototype presentation.*
 
-1. Extracts business entities from French partnership descriptions, including sector, location, certifications, and company size.
-2. Retrieves candidate company profiles with multilingual semantic search and lexical search, then applies eligibility rules and rank fusion.
-3. Provides a guided dialogue, explanations, and a browser interface for the partnership workflow.
-4. Retrieves Moroccan legal and contract material to support French document drafts, with source traceability and coherence warnings.
+> **Portfolio scope:** This public repository documents the project. The implementation, trained models, and curated legal corpus are in a separate private handoff. This repository alone cannot run the application. Source access requires permission from the relevant rights holder.
+
+## At a glance
+
+| Area | Implemented approach |
+| --- | --- |
+| Conversation | A compiled LangGraph `StateGraph` routes offer turns through intent detection, field collection, checks, optional service calls, response generation, and persistence. |
+| Matching | Multilingual E5 vector retrieval and BM25 lexical retrieval, eligibility rules, then reciprocal rank fusion (RRF). |
+| Documents | Hybrid retrieval over Moroccan legal and contract material, French prompts, configurable LLM invocation, source references, and NLI coherence warnings. |
+| Application | React/TypeScript interface, five FastAPI services, and SQLite-backed business and conversation state. |
+
+## Problem and objectives
+
+Finding a suitable partner takes more than keyword search. A company needs to express its requirements, compare candidates against constraints, understand why a match appeared, and prepare documents without treating machine output as a legal or commercial decision.
+
+The prototype makes that sequence inspectable: collect a complete offer, extract French business entities, rank eligible profiles, explain results, and produce drafts with traceable source material. Users confirm business actions and review generated documents.
+
+## Key features and screenshots
+
+- **Offer workspace:** guided questions, editable fields, explicit matching and document actions, and persisted history.
+- **Advisory assistant:** read-only business and legal guidance based on retrieved passages; it cannot alter offers.
+- **Matching view:** ranked candidates with source ranks, eligibility checks, and optional priority explanations.
+- **Document workspace:** EBF, RFP, NDA, letters of intent, and other families, with human review before use.
+- **Business workflow:** authenticated enterprise profiles, offers, marketplace listings, applications, and matching history.
+
+![Advisory assistant in the local prototype](docs/screenshots/advisory-chat.png)
+
+*Real advisory-chat capture from the project's prototype presentation. The read-only role is visible in the interface.*
+
+These are archived captures from the project presentation. A fresh capture could not be completed during this documentation pass because the local browser could not reach the development server.
+
+## System architecture
 
 ```mermaid
 flowchart LR
-    A[Partnership need] --> B[French entity extraction]
-    B --> C[Hybrid candidate retrieval]
-    C --> D[Eligibility rules and ranking]
-    D --> E[Review in the web app]
-    E --> F[Source-backed document drafts]
-    F --> G[Human decision]
+    User[Business user] --> Web[React and TypeScript UI]
+    Web --> Dialogue[Dialogue FastAPI service]
+    Dialogue --> State[(SQLite business and chat state)]
+    Dialogue --> NER[French NER service]
+    Dialogue --> Match[Matching service]
+    Dialogue --> Doc[RAG document service]
+    Dialogue -. optional .-> BASS[BASS shadow scoring]
+    Match --> Profiles[(Chroma profiles and BM25 index)]
+    Doc --> Corpus[(Chroma corpus and BM25 index)]
+    Doc --> LLM[Configured LLM provider]
 ```
 
-## My engineering work
+Dialogue owns the authenticated workflow and calls specialized services through HTTP clients. Matching and document retrieval maintain separate indexes. [Architecture details](docs/architecture.md) include storage boundaries and a data-model diagram.
 
-- Implemented five local FastAPI services and a React/TypeScript frontend.
-- Built CPU-compatible local inference with multilingual E5 embeddings, a fine-tuned French NER model, and NLI checks.
-- Used ChromaDB, BM25, and reciprocal rank fusion for retrieval; kept model and provider paths configurable.
-- Added reproducible setup, service health checks, automated tests, and a versioned private handoff for the company.
+## AI engineering and LangGraph
 
-## Verified prototype status
+The operational assistant is **one controlled LangGraph workflow**, not a free-form multi-agent system. Its nodes decide whether to collect more information, validate the offer, request NER and Matching, prepare a document action, or answer without changing business state. The advisory assistant follows a separate read-only service path. The LLM helps phrase responses and drafts; application code controls state transitions and side effects.
 
-The handoff was tested in a fresh Windows environment: **549 automated tests passed**, the frontend production build completed, and functional checks covered entity extraction, matching, document retrieval, and an NLI-checked NDA draft. The Matching fixture contains **55 synthetic company profiles**. These numbers describe a prototype validation run, not live business performance.
+```mermaid
+flowchart LR
+    Turn[User turn] --> Load[Load session]
+    Load --> Intent[Normalize and route intent]
+    Intent -->|offer| Fields[Merge fields and check completeness]
+    Intent -->|advice| Advice[Prepare read-only answer]
+    Intent -->|explicit action| Confirm[Validate requested action]
+    Fields --> Checks[NLI and contract signals]
+    Checks --> Services[Optional NER Matching DocGen]
+    Confirm --> Services
+    Advice --> Reply[Generate French response]
+    Services --> Reply
+    Reply --> Save[Persist turn]
+```
 
-## Technology
+See [LangGraph implementation](docs/langgraph.md), [chatbot architecture](docs/chatbot.md), and [AI engineering](docs/ai-engineering.md) for the exact branches, memory boundary, prompts, and safeguards.
 
-Python, FastAPI, Pydantic, PyTorch, Sentence Transformers, ChromaDB, BM25, Ollama, React, TypeScript, Vite, and PowerShell.
+## Data flow and processing
 
-## Availability
+1. A French description and form values become validated dialogue fields.
+2. For an authorized matching action, Dialogue calls local NER and converts partner requirements into the Matching input contract.
+3. Matching retrieves up to 50 candidates from each of E5/Chroma and BM25, removes candidates failing hard rules, and fuses surviving ranks with RRF (`k=60`). The requester is excluded from its own results.
+4. For a document action, RAG retrieves clauses, builds a document-family prompt, invokes the configured LLM, and returns source metadata plus non-blocking coherence warnings.
 
-This repository is a public project overview. The implementation, trained models, and document corpus are part of a separate private company handoff. A technical walkthrough or source review can be arranged with the relevant permission.
+See [data pipelines](docs/data-pipeline.md) and [workflows](docs/workflows.md) for failure behavior and handoffs.
 
----
+## Technology stack
 
-**Résumé en français :** Prototype d'aide à la recherche de partenaires pour les entreprises marocaines. Il combine extraction d'entités, recherche hybride, règles d'éligibilité, interface web et génération de documents en français avec sources traçables. Les résultats sont soumis à une validation humaine.
+| Technology | Purpose | Implementation in this project |
+| --- | --- | --- |
+| Python, FastAPI, Pydantic | Service APIs and contracts | Dialogue, NER, Matching, DocGen, and optional Scoring APIs. |
+| LangGraph | Controlled orchestration | Compiled `StateGraph` with typed turn state, nodes, conditional branches, and explicit service-call paths. |
+| LangChain | LLM integration | Document generator builds prompts from retrieved clauses and selects a configured provider. |
+| CamemBERT / Transformers | French entity extraction | Locally fine-tuned model recognizes sector, NACE, zone, certification, and contract entities. |
+| Sentence Transformers / multilingual E5 | Semantic retrieval | `intfloat/multilingual-e5-base` embeds profiles and document passages with query/passage prefixes. |
+| ChromaDB | Persistent vector search | Separate local profile and document collections. |
+| BM25 and RRF | Lexical search and rank fusion | BM25 retrieves terms and chunks; RRF combines eligible ranked results. |
+| NLI cross-encoder | Coherence checks | Local model flags possible clause contradictions as warnings. |
+| SQLite | Persistence | Accounts, enterprises, offers, submissions, matching runs, and chat messages. |
+| Ollama / provider adapters | Text generation | Local configuration uses Ollama; source also supports configured alternatives. |
+| React, TypeScript, Vite | Browser interface | Authenticated offer, matching, advisory, document, and marketplace workspaces. |
+
+## Repository structure
+
+The private source tree contains `services/dialogue-service/`, `services/nlp-service/`, `services/matching-service/`, `services/rag/`, `services/scoring-service/`, `api/routes/`, `data/`, and `tests/`. This public portfolio contains documentation and screenshots only. The [source map](docs/architecture.md#source-map) identifies key implementation files.
+
+## Installation and local execution
+
+With the authorized source package and separate runtime assets, the verified Windows setup uses Python 3.13, Node 22, npm, and Ollama. From the **private source root**, `setup.ps1` installs dependencies and assets, builds the frontend, starts services, indexes the supplied fixtures and corpus, and performs functional checks. `start.ps1`, `status.ps1`, `verify.ps1`, and `stop.ps1` support later local sessions. After successful setup, the app is at `http://127.0.0.1:8000/`. The public portfolio does not include these scripts or assets.
+
+## Testing and validation
+
+This documentation pass reran all six Python suites: **549 tests and 11 subtests passed**. The frontend build also passed, with a non-blocking JavaScript bundle-size warning. An earlier fresh-environment handoff additionally recorded healthy checks for five APIs, NER inference, matching retrieval, hybrid RAG search, and a source-backed NDA draft with NLI validation. Those are prototype checks, not measured real-world matching quality. During this documentation pass, Vite started locally, but a new browser end-to-end check could not be completed because the browser could not reach its port.
+
+## Engineering challenges and solutions
+
+The key design choice was to constrain business actions in the state graph while using language models for phrasing and drafting. Matching combines semantic and exact-term retrieval but applies eligibility rules before fusion. Document generation keeps source references and surfaces coherence problems for review. [Technical decisions](docs/technical-decisions.md) explains tradeoffs.
+
+## Technical limitations
+
+The matching demonstration uses **55 synthetic profiles**; ranking has not been validated on a large live business dataset. Optional graph ranking, BASS shadow scoring, and anomaly screening are experimental and disabled in the example configuration. Generated legal text needs qualified review. Model weights and the curated corpus are excluded from this public repository pending rights review.
+
+## Future improvements
+
+- Evaluate candidate ranking on consented, representative partner data and task-level feedback.
+- Measure dialogue recovery and completion across realistic French business scenarios.
+- Test source attribution and human review outcomes for each document family.
+- Revisit optional graph and scoring layers after separate reproducible evaluation.
+
+## Technical reading
+
+[Architecture](docs/architecture.md) · [AI engineering](docs/ai-engineering.md) · [LangGraph](docs/langgraph.md) · [Chatbot](docs/chatbot.md) · [Workflows](docs/workflows.md) · [Data pipelines](docs/data-pipeline.md) · [Technical decisions](docs/technical-decisions.md)
+
+**Résumé en français :** Prototype d'aide à la recherche de partenaires pour les entreprises marocaines. Un assistant opérationnel LangGraph structure l'offre et contrôle les actions; un assistant conseil séparé reste en lecture seule. Recherche hybride, filtres d'éligibilité et génération documentaire avec sources soutiennent une décision humaine.
