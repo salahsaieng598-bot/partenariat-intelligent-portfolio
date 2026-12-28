@@ -1,0 +1,47 @@
+model_version: bass-expert-bn-v1
+feature_contract_version: bass-feature-contract-v1
+runtime_status: shadow_experimental
+integration_mode: isolated_not_live
+target_semantics: expert_estimate_of_partnership_fit_not_empirically_calibrated_success_probability
+calibrated: false
+state_order: [LOW, MEDIUM, HIGH]
+baseline: 0.50
+sigmoid_scale: 2.00
+
+# Uniform root priors are an explicit cold-start assumption. They are not
+# estimated from production outcomes and must be recalibrated when real labels
+# become available.
+root_priors:
+  X1_sector_compatibility: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X2_certification_coverage: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X3_size_balance: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X4_geographic_proximity: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X5_verified_history: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X6_semantic_similarity: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+
+# P(X7 reputation | X5 verified history), taken from the mathematical draft.
+reputation_given_history:
+  LOW: {LOW: 0.60, MEDIUM: 0.30, HIGH: 0.10}
+  MEDIUM: {LOW: 0.20, MEDIUM: 0.55, HIGH: 0.25}
+  HIGH: {LOW: 0.05, MEDIUM: 0.25, HIGH: 0.70}
+
+partnership_models:
+  sous_traitance:
+    label: Sous-traitance
+    aliases:
+      - sous-traitance
+      - sous traitance
+      - sous-traitant
+      - sous traitant
+      - sous-traitant technique
+      - sous traitant technique
+      - subcontracting
+    expert_fit_parameters:
+      X1_sector_compatibility: {LOW: 0.25, MEDIUM: 0.55, HIGH: 0.85}
+      X2_certification_coverage: {LOW: 0.20, MEDIUM: 0.55, HIGH: 0.88}
+      X3_size_balance: {LOW: 0.40, MEDIUM: 0.65, HIGH: 0.70}
+      X4_geographic_proximity: {LOW: 0.10, MEDIUM: 0.45, HIGH: 0.92}
+      X5_verified_history: {LOW: 0.18, MEDIUM: 0.55, HIGH: 0.90}
+      X6_semantic_similarity: {LOW: 0.25, MEDIUM: 0.52, HIGH: 0.78}
+      X7_verified_reputation: {LOW: 0.20, MEDIUM: 0.58, HIGH: 0.86}
+

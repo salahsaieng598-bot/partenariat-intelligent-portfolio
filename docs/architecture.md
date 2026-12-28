@@ -1,6 +1,6 @@
 # System architecture
 
-This page maps the private implementation by responsibility. File paths are supplied for technical discussion; the source itself is not in this public portfolio.
+This page maps the implementation in this repository by responsibility.
 
 ## Service boundaries
 
@@ -44,7 +44,7 @@ The diagram is a conceptual subset: it omits many columns and does not imply eve
 
 ## Source map
 
-| Concern | Main private source path |
+| Concern | Main source path |
 | --- | --- |
 | Frontend routes and workspaces | `services/dialogue-service/frontend/src/app/App.tsx`, `pages/`, `components/` |
 | Dialogue API and ownership checks | `services/dialogue-service/main.py` |

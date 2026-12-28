@@ -1,0 +1,1964 @@
+[
+  {
+    "profil_id": "7c7b9f2d-6f7e-4c3d-9d9a-2a6a6e0d5f31",
+    "org": "Atlas Flux Exemple",
+    "statut": "actif",
+    "secteur": "logistique industrielle",
+    "nace_codes": [
+      "52.10",
+      "52.24"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Tanger",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 186,
+      "ca_mad": 124000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "partenaire commercial",
+      "joint-venture"
+    ],
+    "description": "passage: Opérateur logistique synthétique spécialisé dans la gestion de flux industriels, le cross-docking et la préparation de commandes pour sites de production. L'entreprise propose des solutions de stockage tampon, traçabilité des palettes et coordination des expéditions vers des clients au Maroc et au Maghreb, avec une forte orientation process et sécurité opérationnelle.",
+    "keywords": [
+      "entreposage",
+      "cross-docking",
+      "supply chain",
+      "traçabilité",
+      "flux industriels"
+    ]
+  },
+  {
+    "profil_id": "d8a3f4a1-9a3f-48d1-8a87-1e3d7b7e2c42",
+    "org": "Rif Transit Exemple",
+    "statut": "actif",
+    "secteur": "transport routier",
+    "nace_codes": [
+      "49.41"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Tétouan",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 72,
+      "ca_mad": 38500000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "sous-traitant",
+      "distributeur"
+    ],
+    "description": "passage: Société synthétique de transport routier dédiée aux liaisons interurbaines B2B pour marchandises palettisées, matières premières emballées et livraisons planifiées vers plateformes de distribution. Elle met en avant la ponctualité, le suivi de flotte et la contractualisation de tournées régulières pour industriels et grossistes.",
+    "keywords": [
+      "transport national",
+      "flotte",
+      "livraison B2B",
+      "tournées régulières",
+      "marchandises"
+    ]
+  },
+  {
+    "profil_id": "3f12b61a-2a6a-44c1-bbf5-6f0c3d8f7e53",
+    "org": "Saveurs Atlas Exemple",
+    "statut": "actif",
+    "secteur": "agroalimentaire",
+    "nace_codes": [
+      "10.39",
+      "10.89"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "Halal certification"
+    ],
+    "zones": [
+      "Fès",
+      "Meknès"
+    ],
+    "taille": {
+      "effectif": 94,
+      "ca_mad": 46800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "exportateur",
+      "distributeur"
+    ],
+    "description": "passage: Entreprise agroalimentaire synthétique orientée transformation et conditionnement de produits alimentaires à destination des circuits modernes et semi-grossistes. Son positionnement repose sur la standardisation des recettes, la gestion des lots et la capacité à produire sous marque partenaire pour des référencements régionaux.",
+    "keywords": [
+      "conditionnement",
+      "co-packing",
+      "produits alimentaires",
+      "marque distributeur",
+      "traçabilité"
+    ]
+  },
+  {
+    "profil_id": "a4c5d9e2-1b74-4e9b-a8c1-9d5a2c7f8b64",
+    "org": "Nexa Digital Exemple",
+    "statut": "actif",
+    "secteur": "informatique et IT",
+    "nace_codes": [
+      "62.01",
+      "62.09"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Rabat",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 41,
+      "ca_mad": 19800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "partenaire commercial",
+      "joint-venture"
+    ],
+    "description": "passage: ESN synthétique proposant développement applicatif, intégration d'API, hébergement supervisé et accompagnement en cybersécurité pour PME et ETI. L'entreprise cherche des alliances pour co-déployer des plateformes métier, des portails B2B et des outils d'automatisation orientés performance opérationnelle.",
+    "keywords": [
+      "développement logiciel",
+      "API",
+      "cybersécurité",
+      "intégration",
+      "plateforme B2B",
+      "SaaS"
+    ]
+  },
+  {
+    "profil_id": "b61f8c73-5d2b-4cfd-91ea-7a4c6e9d1f75",
+    "org": "Bati Horizon Exemple",
+    "statut": "actif",
+    "secteur": "BTP et construction",
+    "nace_codes": [
+      "41.20",
+      "43.29"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Marrakech",
+      "Agadir"
+    ],
+    "taille": {
+      "effectif": 228,
+      "ca_mad": 176000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "fournisseur",
+      "joint-venture"
+    ],
+    "description": "passage: Acteur synthétique du BTP intervenant sur chantiers tertiaires et industriels avec des compétences en gros œuvre, second œuvre technique et coordination de lots. La société recherche des partenariats de sous-traitance qualifiée et des groupements pour répondre à des appels d'offres structurés au niveau régional.",
+    "keywords": [
+      "chantier",
+      "gros œuvre",
+      "second œuvre",
+      "appel d'offres",
+      "coordination de lots"
+    ]
+  },
+  {
+    "profil_id": "c8e7a4b5-6f91-4d37-8d84-3b7f2e1c8a86",
+    "org": "FilMaroc Style Exemple",
+    "statut": "actif",
+    "secteur": "textile et habillement",
+    "nace_codes": [
+      "14.13",
+      "13.30"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Tanger",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 133,
+      "ca_mad": 62200000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "exportateur",
+      "fournisseur"
+    ],
+    "description": "passage: Fabricant textile synthétique focalisé sur la confection de séries courtes et moyennes pour marques régionales, avec maîtrise de la coupe, de l'assemblage et du contrôle qualité final. L'entreprise privilégie les collaborations en co-fabrication et la production sous cahier des charges pour collections capsules et uniformes professionnels.",
+    "keywords": [
+      "confection",
+      "séries courtes",
+      "uniformes",
+      "qualité textile",
+      "co-fabrication"
+    ]
+  },
+  {
+    "profil_id": "e1d9f3c8-7a22-4b7c-9f6d-8c2e4a5b9d97",
+    "org": "MetalForge Sud Exemple",
+    "statut": "actif",
+    "secteur": "industrie métallique",
+    "nace_codes": [
+      "25.11",
+      "25.62"
+    ],
+    "certifications": [
+      "CE marking",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Oujda",
+      "Fès"
+    ],
+    "taille": {
+      "effectif": 58,
+      "ca_mad": 27400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "fournisseur",
+      "partenaire commercial"
+    ],
+    "description": "passage: PME synthétique de transformation métallique offrant découpe, assemblage, traitement de surface et fabrication de structures légères pour équipements industriels et projets d'aménagement. Son intérêt porte sur des contrats récurrents avec donneurs d'ordre recherchant fiabilité dimensionnelle et délais maîtrisés.",
+    "keywords": [
+      "chaudronnerie",
+      "usinage",
+      "structures métalliques",
+      "tolérances",
+      "fabrication industrielle"
+    ]
+  },
+  {
+    "profil_id": "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8",
+    "org": "Solaris Maghreb Exemple",
+    "statut": "actif",
+    "secteur": "énergie renouvelable",
+    "nace_codes": [
+      "35.11",
+      "43.21"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "CE marking",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Casablanca",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 167,
+      "ca_mad": 138000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "importateur",
+      "joint-venture"
+    ],
+    "description": "passage: Société synthétique active dans l'intégration de solutions solaires pour sites industriels, bâtiments tertiaires et bases logistiques. Elle assemble des offres incluant étude de dimensionnement, installation, supervision et maintenance, avec un intérêt marqué pour des alliances technologiques et l'accès à des composants certifiés.",
+    "keywords": [
+      "solaire",
+      "intégration énergétique",
+      "maintenance",
+      "dimensionnement",
+      "photovoltaïque",
+      "onduleurs"
+    ]
+  },
+  {
+    "profil_id": "91b5d6e4-2c18-4f9e-b3d1-5a7c8e2f1bb9",
+    "org": "AgriTerroir Exemple",
+    "statut": "actif",
+    "secteur": "agriculture",
+    "nace_codes": [
+      "01.13",
+      "01.25"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "Halal certification"
+    ],
+    "zones": [
+      "Meknès",
+      "Agadir"
+    ],
+    "taille": {
+      "effectif": 23,
+      "ca_mad": 9200000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "exportateur",
+      "fournisseur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Exploitation agricole synthétique structurée autour de cultures à forte valeur ajoutée et d'un modèle orienté sécurisation des débouchés. Le profil vise des accords de fourniture avec transformateurs, distributeurs spécialisés et partenaires capables d'absorber des volumes saisonniers avec exigences de qualité constantes.",
+    "keywords": [
+      "production agricole",
+      "volumes saisonniers",
+      "approvisionnement",
+      "qualité produit",
+      "filière"
+    ]
+  },
+  {
+    "profil_id": "62c8e1a9-3d47-4b5f-8c2a-7e1d9f4b2cc0",
+    "org": "Nova Trade Réseau Exemple",
+    "statut": "actif",
+    "secteur": "commerce et distribution",
+    "nace_codes": [
+      "46.90",
+      "47.19"
+    ],
+    "certifications": [
+      "Bureau Veritas",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Casablanca",
+      "Marrakech"
+    ],
+    "taille": {
+      "effectif": 37,
+      "ca_mad": 16400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Distributeur synthétique multi-réseaux couvrant la vente B2B de références non alimentaires auprès de revendeurs, détaillants organisés et comptes régionaux. L'entreprise recherche des fournisseurs fiables, des exclusivités de distribution et des partenariats de lancement pour renforcer son portefeuille de marques.",
+    "keywords": [
+      "distribution",
+      "grossiste",
+      "réseau de revendeurs",
+      "importation",
+      "lancement produit"
+    ]
+  },
+  {
+    "profil_id": "5e9f2b7c-4a56-4d1e-9b8f-2c6d7a3e1dd1",
+    "org": "PharmaCare Atlas Exemple",
+    "statut": "actif",
+    "secteur": "santé et pharmacie",
+    "nace_codes": [
+      "21.20",
+      "46.46"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 27001",
+      "CE marking"
+    ],
+    "zones": [
+      "Rabat",
+      "Tanger"
+    ],
+    "taille": {
+      "effectif": 89,
+      "ca_mad": 73400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "importateur"
+    ],
+    "description": "passage: Opérateur synthétique positionné sur la distribution et la coordination de solutions santé à destination des cliniques, laboratoires et réseaux de pharmacies. Le profil met l'accent sur la conformité documentaire, la protection des données et l'introduction de produits ou dispositifs nécessitant un accompagnement commercial structuré.",
+    "keywords": [
+      "dispositifs médicaux",
+      "distribution santé",
+      "conformité",
+      "cliniques",
+      "pharmacie",
+      "données sensibles"
+    ]
+  },
+  {
+    "profil_id": "1f3e6f0a-7c5d-4b98-9d3a-2a6f91c0b4e1",
+    "org": "NordHub Exemple",
+    "statut": "actif",
+    "secteur": "logistique industrielle",
+    "nace_codes": [
+      "52.10",
+      "52.29"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Tanger",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 64,
+      "ca_mad": 31800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "importateur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Plateforme logistique synthétique orientée vers la mutualisation de stockage, la gestion de flux amont et la coordination d'approvisionnements pour opérateurs industriels. Le profil se distingue par une offre centrée sur les interfaces quai-usine, la réduction des ruptures de stock et la consolidation de livraisons intersites.",
+    "keywords": [
+      "stockage mutualisé",
+      "gestion des quais",
+      "approvisionnement usine",
+      "consolidation",
+      "flux amont"
+    ]
+  },
+  {
+    "profil_id": "6a9d3c2e-1b8f-4f71-a0d7-5c2e8b4f9a12",
+    "org": "Atlas Convoyage Exemple",
+    "statut": "actif",
+    "secteur": "transport routier",
+    "nace_codes": [
+      "49.41",
+      "52.21"
+    ],
+    "certifications": [
+      "ISO 45001"
+    ],
+    "zones": [
+      "Oujda",
+      "Fès"
+    ],
+    "taille": {
+      "effectif": 19,
+      "ca_mad": 7400000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "exportateur"
+    ],
+    "description": "passage: Opérateur synthétique de transport routier spécialisé dans les trajets contractuels entre zones de production, points de regroupement et clients professionnels. L'entreprise recherche des accords durables pour tournées planifiées, transport de charges palettisées et relais vers corridors régionaux.",
+    "keywords": [
+      "trajets contractuels",
+      "charges palettisées",
+      "tournées planifiées",
+      "corridors régionaux",
+      "relais transport"
+    ]
+  },
+  {
+    "profil_id": "3c1b7e5d-8f24-46d2-bf36-91e7c0a5d243",
+    "org": "Terroir Process Exemple",
+    "statut": "actif",
+    "secteur": "agroalimentaire",
+    "nace_codes": [
+      "10.32",
+      "10.39"
+    ],
+    "certifications": [
+      "Halal certification",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Agadir",
+      "Marrakech"
+    ],
+    "taille": {
+      "effectif": 142,
+      "ca_mad": 88700000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "fournisseur",
+      "exportateur"
+    ],
+    "description": "passage: Unité synthétique de transformation agroalimentaire dédiée au conditionnement de références destinées aux circuits horeca, grossistes régionaux et partenaires à marque privée. Elle met en avant sa flexibilité sur les formats, les cadences de production et la sécurisation des volumes en haute saison.",
+    "keywords": [
+      "conditionnement alimentaire",
+      "marque privée",
+      "formats horeca",
+      "cadences de production",
+      "volumes saisonniers"
+    ]
+  },
+  {
+    "profil_id": "8e4a2d91-5f67-4c0d-a4c8-7b1f3e9d6c54",
+    "org": "Logic Atlas Exemple",
+    "statut": "actif",
+    "secteur": "informatique et IT",
+    "nace_codes": [
+      "62.01",
+      "63.11"
+    ],
+    "certifications": [
+      "ISO 27001"
+    ],
+    "zones": [
+      "Rabat",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 173,
+      "ca_mad": 129000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "joint-venture"
+    ],
+    "description": "passage: Entreprise synthétique de services numériques qui conçoit des solutions métier pour la gestion documentaire, l'interconnexion B2B et l'analyse de données opérationnelles. Son intérêt de partenariat porte sur l'intégration de briques spécialisées, la co-construction de produits sectoriels et le déploiement régional.",
+    "keywords": [
+      "interopérabilité B2B",
+      "gestion documentaire",
+      "analyse de données",
+      "produit sectoriel",
+      "déploiement régional"
+    ]
+  },
+  {
+    "profil_id": "b5c8f1e7-2d34-4a79-9e6b-0f3a7c2d8e65",
+    "org": "Chantier Plus Exemple",
+    "statut": "actif",
+    "secteur": "BTP et construction",
+    "nace_codes": [
+      "41.20",
+      "43.99"
+    ],
+    "certifications": [
+      "ISO 45001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Meknès"
+    ],
+    "taille": {
+      "effectif": 11,
+      "ca_mad": 5100000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "partenaire commercial"
+    ],
+    "description": "passage: Structure synthétique de construction intervenant principalement sur des lots d'exécution, travaux de second œuvre et prestations ciblées pour promoteurs et entreprises générales. Le profil privilégie les collaborations à périmètre clair, avec engagement sur délais, conformité de chantier et disponibilité rapide des équipes.",
+    "keywords": [
+      "second œuvre",
+      "lots d'exécution",
+      "entreprise générale",
+      "délais chantier",
+      "équipes mobiles"
+    ]
+  },
+  {
+    "profil_id": "d2f7a3c6-9b41-4e52-a1f9-6c8d2e5b7f76",
+    "org": "Confection Rif Exemple",
+    "statut": "actif",
+    "secteur": "textile et habillement",
+    "nace_codes": [
+      "14.14",
+      "14.19"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "CE marking"
+    ],
+    "zones": [
+      "Tétouan",
+      "Tanger"
+    ],
+    "taille": {
+      "effectif": 87,
+      "ca_mad": 27900000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "distributeur"
+    ],
+    "description": "passage: Atelier textile synthétique structuré autour de la confection spécialisée, des petites séries premium et de la mise au point de prototypes commercialisables. L'entreprise est adaptée aux partenaires recherchant réactivité, ajustements techniques rapides et fiabilité de finition pour collections ciblées.",
+    "keywords": [
+      "petites séries",
+      "prototypage textile",
+      "finitions premium",
+      "industrialisation modèle",
+      "confection spécialisée"
+    ]
+  },
+  {
+    "profil_id": "4a6e9b20-c1d8-4f3a-8b57-2e9c6d1f8a87",
+    "org": "Forge Delta Exemple",
+    "statut": "actif",
+    "secteur": "industrie métallique",
+    "nace_codes": [
+      "25.61",
+      "25.62"
+    ],
+    "certifications": [
+      "CE marking",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Casablanca",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 236,
+      "ca_mad": 184000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "joint-venture"
+    ],
+    "description": "passage: Groupe synthétique de fabrication métallique disposant d'une capacité intégrée en découpe, usinage de précision et assemblage de sous-ensembles pour applications industrielles. Il cible des alliances avec intégrateurs, constructeurs et donneurs d'ordre souhaitant sécuriser des pièces techniques à cadence soutenue.",
+    "keywords": [
+      "usinage de précision",
+      "sous-ensembles",
+      "pièces techniques",
+      "cadence soutenue",
+      "intégrateurs industriels"
+    ]
+  },
+  {
+    "profil_id": "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98",
+    "org": "EcoVolt Sud Exemple",
+    "statut": "actif",
+    "secteur": "énergie renouvelable",
+    "nace_codes": [
+      "35.11",
+      "43.22"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Agadir",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 34,
+      "ca_mad": 16200000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "importateur",
+      "partenaire technologique"
+    ],
+    "description": "passage: Société synthétique active dans les projets photovoltaïques de moyenne puissance pour bâtiments professionnels, unités de froid et exploitations consommatrices d'énergie. Son positionnement repose sur l'étude technique, l'intégration d'équipements et l'appui à la maintenance préventive sur contrats récurrents.",
+    "keywords": [
+      "photovoltaïque",
+      "moyenne puissance",
+      "maintenance préventive",
+      "bâtiments professionnels",
+      "étude technique"
+    ]
+  },
+  {
+    "profil_id": "9f2b4d6c-8a15-4e7f-b2c9-3d6e1a8f0da9",
+    "org": "Culture Verte Exemple",
+    "statut": "actif",
+    "secteur": "agriculture",
+    "nace_codes": [
+      "01.19",
+      "01.61"
+    ],
+    "certifications": [
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Meknès",
+      "Fès"
+    ],
+    "taille": {
+      "effectif": 7,
+      "ca_mad": 2800000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Exploitation agricole synthétique à vocation B2B, orientée production contractuelle et appui opérationnel à des filières recherchant traçabilité de parcelle et discipline de livraison. Le profil convient à des schémas de sourcing local, essais variétaux et approvisionnement encadré pour transformateurs ou distributeurs spécialisés.",
+    "keywords": [
+      "production contractuelle",
+      "traçabilité parcellaire",
+      "sourcing local",
+      "essais variétaux",
+      "approvisionnement encadré"
+    ]
+  },
+  {
+    "profil_id": "2b7e4c9d-5f30-4a81-8d6f-7c1e9b3d0eb0",
+    "org": "Marché Liaison Exemple",
+    "statut": "actif",
+    "secteur": "commerce et distribution",
+    "nace_codes": [
+      "46.19",
+      "46.90"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "CE marking"
+    ],
+    "zones": [
+      "Marrakech",
+      "Oujda"
+    ],
+    "taille": {
+      "effectif": 52,
+      "ca_mad": 22600000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "exportateur"
+    ],
+    "description": "passage: Intermédiaire commercial synthétique spécialisé dans la structuration de réseaux de distribution régionaux et la mise sur marché de gammes B2B à rotation contrôlée. L'entreprise s'intéresse aux accords d'exclusivité, à la représentation territoriale et aux montages commerciaux avec objectifs de volume.",
+    "keywords": [
+      "réseaux régionaux",
+      "mise sur marché",
+      "accord d'exclusivité",
+      "représentation territoriale",
+      "objectifs de volume"
+    ]
+  },
+  {
+    "profil_id": "5c8d1f3a-6e27-4b90-a5d1-8f2c7e4b1fc1",
+    "org": "Medisafe Réseau Exemple",
+    "statut": "actif",
+    "secteur": "santé et pharmacie",
+    "nace_codes": [
+      "46.46",
+      "86.90"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "Bureau Veritas",
+      "CE marking"
+    ],
+    "zones": [
+      "Rabat",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 121,
+      "ca_mad": 96500000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "fournisseur"
+    ],
+    "description": "passage: Acteur synthétique du secteur santé intervenant sur la diffusion de solutions para-médicales, dispositifs conformes et services associés pour structures privées. Le profil valorise la maîtrise documentaire, la sécurisation des échanges d'information et la capacité à animer un réseau professionnel autour de solutions réglementées.",
+    "keywords": [
+      "dispositifs conformes",
+      "maîtrise documentaire",
+      "réseau professionnel santé",
+      "solutions para-médicales",
+      "échanges sécurisés"
+    ]
+  },
+  {
+    "profil_id": "c1b7f3d8-9e42-4a6b-8d1f-2c5e7a9b1034",
+    "org": "Portique Flux Exemple",
+    "statut": "actif",
+    "secteur": "logistique industrielle",
+    "nace_codes": [
+      "52.10",
+      "52.24"
+    ],
+    "certifications": [
+      "ISO 45001",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Casablanca",
+      "Tanger"
+    ],
+    "taille": {
+      "effectif": 248,
+      "ca_mad": 196000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "importateur",
+      "joint-venture"
+    ],
+    "description": "passage: Prestataire logistique synthétique structuré autour de la manutention industrialisée, du séquencement de composants et de la préparation de flux synchronisés pour ateliers et plateformes de montage. Le profil vise des accords impliquant pilotage de stocks avancés, réception multi-références et organisation d'opérations à forte contrainte de cadence.",
+    "keywords": [
+      "séquencement composants",
+      "stocks avancés",
+      "manutention industrialisée",
+      "réception multi-références",
+      "cadence atelier"
+    ]
+  },
+  {
+    "profil_id": "7a4e2c9d-1f63-4b8a-9d25-5e1b7c3f2045",
+    "org": "Corridor Atlas Exemple",
+    "statut": "actif",
+    "secteur": "transport routier",
+    "nace_codes": [
+      "49.41"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Marrakech",
+      "Oujda"
+    ],
+    "taille": {
+      "effectif": 46,
+      "ca_mad": 21400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "exportateur",
+      "partenaire commercial",
+      "sous-traitant"
+    ],
+    "description": "passage: Société synthétique de transport routier opérant des dessertes contractuelles longues distances pour industriels, négociants et opérateurs de distribution. Elle se positionne sur la continuité de service, l'affectation de véhicules par corridor et la prise en charge de plans de transport récurrents avec engagement de disponibilité.",
+    "keywords": [
+      "plans de transport",
+      "longue distance",
+      "corridors logistiques",
+      "affectation véhicules",
+      "continuité de service"
+    ]
+  },
+  {
+    "profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "org": "Conserve Ligne Exemple",
+    "statut": "actif",
+    "secteur": "agroalimentaire",
+    "nace_codes": [
+      "10.20",
+      "10.89"
+    ],
+    "certifications": [
+      "Halal certification",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Agadir",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 311,
+      "ca_mad": 228000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "distributeur",
+      "exportateur"
+    ],
+    "description": "passage: Industriel agroalimentaire synthétique doté de lignes de transformation et de conditionnement destinées à des gammes B2B nécessitant maîtrise des lots, standardisation des recettes et adaptation des formats de sortie. L'entreprise recherche des débouchés structurés, des contrats de fabrication pour tiers et des relais de distribution sur marchés organisés.",
+    "keywords": [
+      "maîtrise des lots",
+      "formats de sortie",
+      "fabrication pour tiers",
+      "lignes de conditionnement",
+      "standardisation recettes"
+    ]
+  },
+  {
+    "profil_id": "9e3c1a7f-6b52-4d84-8f17-3c6d2b5e4067",
+    "org": "DataForge Maroc Exemple",
+    "statut": "actif",
+    "secteur": "informatique et IT",
+    "nace_codes": [
+      "62.02",
+      "62.09"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Rabat",
+      "Fès"
+    ],
+    "taille": {
+      "effectif": 27,
+      "ca_mad": 11800000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "co-fabricant"
+    ],
+    "description": "passage: Cabinet numérique synthétique intervenant sur l'urbanisation de systèmes, l'intégration d'applications métier et la sécurisation des échanges inter-entreprises. Son intérêt porte sur des coopérations techniques ciblées, notamment pour déployer des connecteurs, des portails fournisseurs et des modules d'orchestration de processus.",
+    "keywords": [
+      "urbanisation SI",
+      "connecteurs métier",
+      "portail fournisseurs",
+      "orchestration processus",
+      "intégration applicative"
+    ]
+  },
+  {
+    "profil_id": "4b9d2e6c-8f31-4a7d-b5c8-1e3f7a2d5078",
+    "org": "Trame Bati Exemple",
+    "statut": "actif",
+    "secteur": "BTP et construction",
+    "nace_codes": [
+      "42.99",
+      "43.39"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 45001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Tétouan",
+      "Meknès"
+    ],
+    "taille": {
+      "effectif": 129,
+      "ca_mad": 74600000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "joint-venture",
+      "fournisseur"
+    ],
+    "description": "passage: Entreprise de construction synthétique spécialisée dans les interventions multi-lots sur bâtiments fonctionnels, plateformes d'activité et aménagements techniques. Elle sait absorber des opérations nécessitant phasage chantier, coordination intercorps d'état et approvisionnement planifié en matériaux et sous-ensembles.",
+    "keywords": [
+      "phasage chantier",
+      "coordination intercorps",
+      "aménagements techniques",
+      "approvisionnement planifié",
+      "multi-lots"
+    ]
+  },
+  {
+    "profil_id": "6f1a8c3d-2e47-4b95-9d62-7a4c1e5f6089",
+    "org": "Atelier Chaîne Exemple",
+    "statut": "actif",
+    "secteur": "textile et habillement",
+    "nace_codes": [
+      "13.30",
+      "14.13"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Tanger",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 203,
+      "ca_mad": 101000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "partenaire commercial"
+    ],
+    "description": "passage: Opérateur textile synthétique organisé pour la fabrication en série, la finition et le contrôle qualité de collections destinées à des donneurs d'ordre régionaux. Le profil est adapté aux partenariats où la stabilité des nomenclatures, la répétabilité de la confection et les délais de réassort sont déterminants.",
+    "keywords": [
+      "réassort textile",
+      "stabilité nomenclatures",
+      "contrôle qualité finition",
+      "fabrication en série",
+      "donneur d'ordre"
+    ]
+  },
+  {
+    "profil_id": "1c5e9b7a-3d64-4f82-a1b9-9e2c6d4f7090",
+    "org": "Acier Pivot Exemple",
+    "statut": "actif",
+    "secteur": "industrie métallique",
+    "nace_codes": [
+      "25.11",
+      "25.73"
+    ],
+    "certifications": [
+      "CE marking",
+      "ISO 9001",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Fès",
+      "Oujda"
+    ],
+    "taille": {
+      "effectif": 84,
+      "ca_mad": 43800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "sous-traitant",
+      "co-fabricant"
+    ],
+    "description": "passage: Fabricant métallique synthétique orienté vers la réalisation d'éléments mécano-soudés, pièces techniques et ensembles prêts à intégrer dans des équipements industriels. L'entreprise valorise sa capacité à gérer des plans clients détaillés, des reprises d'usinage et des séries avec exigences de tolérance resserrée.",
+    "keywords": [
+      "mécano-soudé",
+      "tolérance resserrée",
+      "reprises d'usinage",
+      "plans clients",
+      "ensembles techniques"
+    ]
+  },
+  {
+    "profil_id": "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+    "org": "Helio Cadre Exemple",
+    "statut": "actif",
+    "secteur": "énergie renouvelable",
+    "nace_codes": [
+      "35.30",
+      "43.21"
+    ],
+    "certifications": [
+      "CE marking",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Rabat",
+      "Agadir"
+    ],
+    "taille": {
+      "effectif": 15,
+      "ca_mad": 6900000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "importateur"
+    ],
+    "description": "passage: Structure synthétique dédiée à l'intégration de solutions solaires et de petits systèmes d'optimisation énergétique pour sites professionnels à consommation diffuse. Elle recherche des partenaires capables d'apporter équipements certifiés, expertise de supervision et relais commerciaux sur projets de taille intermédiaire.",
+    "keywords": [
+      "intégration solaire",
+      "supervision énergétique",
+      "sites professionnels",
+      "équipements certifiés",
+      "projets intermédiaires"
+    ]
+  },
+  {
+    "profil_id": "3a7c1e5d-9f42-4b86-a6d3-5c8e2f4b9023",
+    "org": "Terres Pilotées Exemple",
+    "statut": "actif",
+    "secteur": "agriculture",
+    "nace_codes": [
+      "01.24",
+      "01.50"
+    ],
+    "certifications": [
+      "Bureau Veritas",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Meknès",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 38,
+      "ca_mad": 17300000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "exportateur",
+      "joint-venture"
+    ],
+    "description": "passage: Exploitation agricole synthétique orientée production structurée, contractualisation de volumes et suivi technique de parcelles pour filières à valeur ajoutée. Le profil convient à des montages où la visibilité sur calendrier cultural, la constance qualitative et la discipline de collecte sont essentielles.",
+    "keywords": [
+      "calendrier cultural",
+      "suivi de parcelles",
+      "contractualisation volumes",
+      "collecte agricole",
+      "constance qualitative"
+    ]
+  },
+  {
+    "profil_id": "5b8e2d4c-1f63-4a79-9c15-6d3f7a1e0134",
+    "org": "Canal Négoce Exemple",
+    "statut": "actif",
+    "secteur": "commerce et distribution",
+    "nace_codes": [
+      "46.18",
+      "46.69"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "CE marking"
+    ],
+    "zones": [
+      "Casablanca",
+      "Marrakech"
+    ],
+    "taille": {
+      "effectif": 96,
+      "ca_mad": 58700000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "partenaire commercial",
+      "joint-venture"
+    ],
+    "description": "passage: Maison de négoce synthétique travaillant la représentation de gammes techniques, l'animation de portefeuille B2B et le maillage de revendeurs spécialisés. Elle privilégie des partenariats fondés sur la profondeur de gamme, l'appui avant-vente et la construction de canaux de distribution différenciés.",
+    "keywords": [
+      "représentation de gammes",
+      "revendeurs spécialisés",
+      "appui avant-vente",
+      "maillage commercial",
+      "portefeuille B2B"
+    ]
+  },
+  {
+    "profil_id": "7e4b1c9d-2a58-4f90-b7d6-1c5e8a3f1245",
+    "org": "Clinisource Exemple",
+    "statut": "actif",
+    "secteur": "santé et pharmacie",
+    "nace_codes": [
+      "21.20",
+      "46.46"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "CE marking",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Tétouan",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 172,
+      "ca_mad": 143000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "importateur"
+    ],
+    "description": "passage: Entreprise synthétique du secteur santé opérant sur la diffusion de dispositifs, consommables et solutions associées à destination d'acteurs cliniques et pharmaceutiques. Son modèle repose sur la conformité documentaire, la traçabilité des références sensibles et la capacité à structurer des lancements produits avec support métier.",
+    "keywords": [
+      "traçabilité références",
+      "consommables santé",
+      "conformité documentaire",
+      "lancement produit médical",
+      "support métier"
+    ]
+  },
+  {
+    "profil_id": "9d6a7b11-3c42-4f8d-a1b7-5e2f9c4d7011",
+    "org": "Syncro Parc Exemple",
+    "statut": "actif",
+    "secteur": "logistique industrielle",
+    "nace_codes": [
+      "52.10",
+      "52.29"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Meknès",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 118,
+      "ca_mad": 67200000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "sous-traitant",
+      "partenaire commercial"
+    ],
+    "description": "passage: Opérateur logistique synthétique positionné sur les schémas industriels à flux cadencés, avec prestations de stockage intermédiaire, ordonnancement de sorties et préparation de lots pour ateliers, distributeurs et importateurs. L'entreprise cherche des partenariats où la visibilité sur les volumes, la discipline documentaire et la tenue des créneaux de chargement sont des critères déterminants.",
+    "keywords": [
+      "ordonnancement de sorties",
+      "stockage intermédiaire",
+      "lots industriels",
+      "créneaux de chargement",
+      "discipline documentaire"
+    ]
+  },
+  {
+    "profil_id": "1c4e8f22-6a95-4b0e-b3d1-7f5a2c8e8122",
+    "org": "Voie Marchande Exemple",
+    "statut": "actif",
+    "secteur": "transport routier",
+    "nace_codes": [
+      "49.41",
+      "52.21"
+    ],
+    "certifications": [
+      "Bureau Veritas",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Tanger",
+      "Oujda"
+    ],
+    "taille": {
+      "effectif": 154,
+      "ca_mad": 91400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "sous-traitant",
+      "exportateur"
+    ],
+    "description": "passage: Entreprise synthétique de transport routier couvrant des liaisons commerciales entre pôles urbains, zones logistiques et clients professionnels à fréquence régulière. Son modèle privilégie la contractualisation de plans de route, le transport sous engagement de créneau et la desserte multi-points pour opérateurs ayant besoin d'un partenaire fiable sur moyenne et longue distance.",
+    "keywords": [
+      "plans de route",
+      "desserte multi-points",
+      "créneaux garantis",
+      "liaisons commerciales",
+      "moyenne distance",
+      "longue distance"
+    ]
+  },
+  {
+    "profil_id": "5f2b9c33-1d76-4e9a-8c4f-2a7d6e1f9233",
+    "org": "Origine Saveur Exemple",
+    "statut": "actif",
+    "secteur": "agroalimentaire",
+    "nace_codes": [
+      "10.84",
+      "10.89"
+    ],
+    "certifications": [
+      "Halal certification",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Fès",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 33,
+      "ca_mad": 14800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "fournisseur",
+      "partenaire commercial"
+    ],
+    "description": "passage: PME synthétique spécialisée dans l'élaboration et le conditionnement de produits transformés à destination de circuits spécialisés, grossistes et marques partenaires. Elle s'adresse à des acteurs recherchant une structure capable de gérer des recettes stabilisées, des lots homogènes et des productions sous cahier des charges avec adaptation de format.",
+    "keywords": [
+      "recettes stabilisées",
+      "productions sous cahier des charges",
+      "lots homogènes",
+      "conditionnement alimentaire",
+      "adaptation de format"
+    ]
+  },
+  {
+    "profil_id": "7a1d3e44-8b27-4c6f-9d52-3e8f4b2a0344",
+    "org": "Pilotage SI Exemple",
+    "statut": "actif",
+    "secteur": "informatique et IT",
+    "nace_codes": [
+      "62.01",
+      "62.03"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Casablanca",
+      "Marrakech"
+    ],
+    "taille": {
+      "effectif": 61,
+      "ca_mad": 28900000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "partenaire commercial",
+      "joint-venture"
+    ],
+    "description": "passage: Société numérique synthétique orientée intégration d'applications métier, automatisation de workflows et supervision d'infrastructures pour entreprises multisites. Le profil intéresse des partenaires qui souhaitent compléter une offre de transformation digitale par des briques d'interopérabilité, de gestion des accès et de suivi opérationnel.",
+    "keywords": [
+      "automatisation de workflows",
+      "interopérabilité",
+      "supervision d'infrastructures",
+      "gestion des accès",
+      "entreprises multisites"
+    ]
+  },
+  {
+    "profil_id": "2e8c5f55-4a18-4d92-a6b3-9c1f7e5d1455",
+    "org": "Structure Horizon Exemple",
+    "statut": "actif",
+    "secteur": "BTP et construction",
+    "nace_codes": [
+      "41.20",
+      "43.99"
+    ],
+    "certifications": [
+      "ISO 45001",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Agadir",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 247,
+      "ca_mad": 193000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "joint-venture"
+    ],
+    "description": "passage: ETI synthétique du bâtiment intervenant sur opérations tertiaires, ouvrages fonctionnels et chantiers nécessitant une coordination serrée entre lots techniques et gros œuvre. L'entreprise se positionne sur des montages de partenariat avec promoteurs, mandataires ou sous-traitants spécialisés pour répondre à des programmes avec phasage complexe et contraintes de délai élevées.",
+    "keywords": [
+      "phasage complexe",
+      "lots techniques",
+      "gros œuvre",
+      "programmes tertiaires",
+      "coordination chantier"
+    ]
+  },
+  {
+    "profil_id": "8b6f2a66-9c31-4e0b-b8d7-4a2e9c6f2566",
+    "org": "Maille Concept Exemple",
+    "statut": "actif",
+    "secteur": "textile et habillement",
+    "nace_codes": [
+      "14.19",
+      "13.92"
+    ],
+    "certifications": [
+      "Bureau Veritas",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Tétouan",
+      "Marrakech"
+    ],
+    "taille": {
+      "effectif": 14,
+      "ca_mad": 5600000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "distributeur",
+      "exportateur"
+    ],
+    "description": "passage: Atelier textile synthétique travaillant des séries ciblées pour marques émergentes, réseaux spécialisés et programmes d'habillement à faible volume mais à exigence de finition élevée. Son intérêt commercial porte sur les collaborations qui valorisent prototypage rapide, validation d'échantillons et lancement progressif avant montée en cadence.",
+    "keywords": [
+      "validation d'échantillons",
+      "prototypage rapide",
+      "faible volume",
+      "montée en cadence",
+      "finitions élevées"
+    ]
+  },
+  {
+    "profil_id": "3d9a7b77-5e42-4f1c-9a6e-1b3f8d7a3677",
+    "org": "Métal Interface Exemple",
+    "statut": "actif",
+    "secteur": "industrie métallique",
+    "nace_codes": [
+      "25.62",
+      "25.73"
+    ],
+    "certifications": [
+      "CE marking",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Oujda",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 42,
+      "ca_mad": 20100000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "partenaire commercial"
+    ],
+    "description": "passage: Fabricant métallique synthétique concentré sur la production de composants usinés, reprises de finition et petits ensembles destinés à l'intégration industrielle. L'entreprise vise des accords avec assembleurs, intégrateurs et fabricants d'équipements ayant besoin de régularité dimensionnelle, documentation technique propre et capacité d'ajustement sur séries courtes.",
+    "keywords": [
+      "composants usinés",
+      "reprises de finition",
+      "régularité dimensionnelle",
+      "séries courtes",
+      "documentation technique"
+    ]
+  },
+  {
+    "profil_id": "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+    "org": "Rayon Vert Industrie Exemple",
+    "statut": "actif",
+    "secteur": "énergie renouvelable",
+    "nace_codes": [
+      "35.11",
+      "43.21"
+    ],
+    "certifications": [
+      "CE marking",
+      "ISO 14001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Rabat",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 92,
+      "ca_mad": 53800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "importateur"
+    ],
+    "description": "passage: Intégrateur synthétique de solutions énergétiques renouvelables pour bâtiments professionnels, bases logistiques et sites semi-industriels. Le profil est particulièrement adapté à des partenariats technologiques ou commerciaux autour de l'importation d'équipements, de l'installation pilotée et de la maintenance planifiée sur portefeuille de clients B2B.",
+    "keywords": [
+      "installation pilotée",
+      "maintenance planifiée",
+      "équipements énergétiques",
+      "bâtiments professionnels",
+      "portefeuille B2B"
+    ]
+  },
+  {
+    "profil_id": "4f7b1c99-6d24-4a8e-b2f1-5c9d3e2a5899",
+    "org": "Ferme Liaison Exemple",
+    "statut": "actif",
+    "secteur": "agriculture",
+    "nace_codes": [
+      "01.13",
+      "01.61"
+    ],
+    "certifications": [
+      "ISO 14001"
+    ],
+    "zones": [
+      "Meknès",
+      "Agadir"
+    ],
+    "taille": {
+      "effectif": 26,
+      "ca_mad": 9300000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "exportateur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Exploitation agricole synthétique structurée pour fournir des volumes pilotés à des transformateurs, négociants ou distributeurs spécialisés, avec un accent sur la planification culturale et la coordination de récolte. L'entreprise recherche des relations commerciales stables permettant d'aligner calendrier de production, exigences de tri et organisation des expéditions.",
+    "keywords": [
+      "planification culturale",
+      "coordination de récolte",
+      "exigences de tri",
+      "volumes pilotés",
+      "organisation des expéditions"
+    ]
+  },
+  {
+    "profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "org": "Réseau Comptoir Exemple",
+    "statut": "actif",
+    "secteur": "commerce et distribution",
+    "nace_codes": [
+      "46.19",
+      "47.19"
+    ],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "zones": [
+      "Fès",
+      "Tanger"
+    ],
+    "taille": {
+      "effectif": 184,
+      "ca_mad": 127000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "importateur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Groupe synthétique de commerce et distribution opérant sur plusieurs bassins de demande via un réseau de comptes professionnels, revendeurs et clients institutionnels. Son profil correspond à des marques ou fournisseurs cherchant un relais structuré pour l'implantation, l'animation de gamme et la couverture commerciale de zones distinctes.",
+    "keywords": [
+      "animation de gamme",
+      "couverture commerciale",
+      "comptes professionnels",
+      "relais structuré",
+      "implantation marché"
+    ]
+  },
+  {
+    "profil_id": "9e2d6f11-8b46-4c7a-9f3e-7a1c5d4e7011",
+    "org": "Santé Logique Exemple",
+    "statut": "actif",
+    "secteur": "santé et pharmacie",
+    "nace_codes": [
+      "46.46",
+      "21.20"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "CE marking"
+    ],
+    "zones": [
+      "Tanger",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 49,
+      "ca_mad": 31600000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "fournisseur"
+    ],
+    "description": "passage: Société synthétique orientée solutions santé et distribution spécialisée, avec capacité à référencer des dispositifs conformes, structurer des flux d'approvisionnement et accompagner des déploiements auprès d'acteurs professionnels. Elle cible des partenariats apportant innovation produit, conformité technique et support d'intégration dans des circuits sensibles.",
+    "keywords": [
+      "référencement de dispositifs",
+      "circuits sensibles",
+      "conformité technique",
+      "approvisionnement santé",
+      "déploiement professionnel"
+    ]
+  },
+  {
+    "profil_id": "2d4a8c11-7f53-4b9e-a1d6-5c7e2f9a1011",
+    "org": "Quai Pilote Exemple",
+    "statut": "actif",
+    "secteur": "logistique industrielle",
+    "nace_codes": [
+      "52.24",
+      "52.29"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "zones": [
+      "Tanger",
+      "Meknès"
+    ],
+    "taille": {
+      "effectif": 29,
+      "ca_mad": 12400000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "fournisseur",
+      "joint-venture"
+    ],
+    "description": "passage: Prestataire logistique synthétique focalisé sur les opérations de quai, la gestion de navettes industrielles et la constitution de lots prêts à expédier pour sites de production et plateformes de transit. Le profil convient à des industriels recherchant un partenaire capable de traiter des flux irréguliers, d'absorber des pics de réception et de maintenir une traçabilité opérationnelle sans lourdeur administrative.",
+    "keywords": [
+      "opérations de quai",
+      "navettes industrielles",
+      "lots prêts à expédier",
+      "pics de réception",
+      "traçabilité opérationnelle"
+    ]
+  },
+  {
+    "profil_id": "6f1b9e22-3c64-4d8a-b7f2-8a1d5c3e2022",
+    "org": "Trajet Nomade Exemple",
+    "statut": "actif",
+    "secteur": "transport routier",
+    "nace_codes": [
+      "49.41"
+    ],
+    "certifications": [
+      "Bureau Veritas",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Agadir",
+      "Oujda"
+    ],
+    "taille": {
+      "effectif": 67,
+      "ca_mad": 35800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "exportateur",
+      "partenaire commercial",
+      "distributeur"
+    ],
+    "description": "passage: Transporteur routier synthétique opérant sur des axes de desserte interrégionaux pour clients professionnels ayant des contraintes de fréquence, de ponctualité et de couverture géographique. L'entreprise se distingue par son organisation des tournées aller-retour, sa capacité à mutualiser des chargements compatibles et sa recherche d'accords commerciaux durables avec chargeurs réguliers.",
+    "keywords": [
+      "desserte interrégionale",
+      "tournées aller-retour",
+      "chargements mutualisés",
+      "chargeurs réguliers",
+      "ponctualité transport"
+    ]
+  },
+  {
+    "profil_id": "9c7e3d33-5a21-4f90-8d4b-1f6a2c7b3033",
+    "org": "Atelier Goût Exemple",
+    "statut": "actif",
+    "secteur": "agroalimentaire",
+    "nace_codes": [
+      "10.85",
+      "10.89"
+    ],
+    "certifications": [
+      "Halal certification",
+      "ISO 9001"
+    ],
+    "zones": [
+      "Casablanca",
+      "Fès"
+    ],
+    "taille": {
+      "effectif": 216,
+      "ca_mad": 136000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "co-fabricant",
+      "distributeur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Industriel agroalimentaire synthétique intervenant sur la préparation, l'assemblage et le conditionnement de gammes destinées aux réseaux de revente, à la restauration organisée et aux marques privées. Il cible des partenariats où la reproductibilité des recettes, la souplesse sur les formats et la gestion rigoureuse des séries sont essentielles pour sécuriser la mise en marché.",
+    "keywords": [
+      "marques privées",
+      "reproductibilité des recettes",
+      "restauration organisée",
+      "gestion des séries",
+      "mise en marché",
+      "conditionnement multi-format"
+    ]
+  },
+  {
+    "profil_id": "1e8f4a44-6b75-4c2d-a9e3-7d5c1b8f4044",
+    "org": "Trame Numérique Exemple",
+    "statut": "actif",
+    "secteur": "informatique et IT",
+    "nace_codes": [
+      "62.02",
+      "63.11"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "CE marking"
+    ],
+    "zones": [
+      "Rabat",
+      "Tétouan"
+    ],
+    "taille": {
+      "effectif": 18,
+      "ca_mad": 7900000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "partenaire technologique",
+      "joint-venture",
+      "fournisseur"
+    ],
+    "description": "passage: Structure IT synthétique spécialisée dans l'intégration de services applicatifs, l'hébergement supervisé et la circulation sécurisée de données entre partenaires métier. Elle recherche des coopérations technologiques sur des cas d'usage concrets comme les extranets fournisseurs, l'automatisation documentaire et les connecteurs pour outils de gestion commerciale.",
+    "keywords": [
+      "hébergement supervisé",
+      "extranet fournisseurs",
+      "automatisation documentaire",
+      "connecteurs applicatifs",
+      "données sécurisées"
+    ]
+  },
+  {
+    "profil_id": "4a2d6b55-8f31-4e7c-b2a4-9c1e7d5f5055",
+    "org": "Bâti Relais Exemple",
+    "statut": "actif",
+    "secteur": "BTP et construction",
+    "nace_codes": [
+      "42.99",
+      "43.21"
+    ],
+    "certifications": [
+      "ISO 45001",
+      "CE marking"
+    ],
+    "zones": [
+      "Marrakech",
+      "Casablanca"
+    ],
+    "taille": {
+      "effectif": 93,
+      "ca_mad": 47100000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "sous-traitant",
+      "co-fabricant"
+    ],
+    "description": "passage: Entreprise synthétique de construction orientée vers les interventions sur ouvrages techniques, lots d'équipement et chantiers nécessitant une exécution coordonnée avec plusieurs métiers. Le profil intéresse des donneurs d'ordre cherchant un partenaire capable de suivre un planning serré, d'assurer la conformité documentaire chantier et de mobiliser rapidement des équipes terrain.",
+    "keywords": [
+      "ouvrages techniques",
+      "planning serré",
+      "équipes terrain",
+      "conformité documentaire chantier",
+      "lots d'équipement"
+    ]
+  },
+  {
+    "profil_id": "7b5c1e66-2d48-4f91-a6d5-3e8f2c9a6066",
+    "org": "Filature Cadence Exemple",
+    "statut": "actif",
+    "secteur": "textile et habillement",
+    "nace_codes": [
+      "13.30",
+      "14.14"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Tanger",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 141,
+      "ca_mad": 69400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "exportateur",
+      "co-fabricant",
+      "partenaire commercial"
+    ],
+    "description": "passage: Opérateur textile synthétique structuré pour la confection récurrente de gammes vestimentaires et la reprise de productions déjà industrialisées par des marques ou distributeurs. Son intérêt de partenariat concerne les programmes où la stabilité des matières, la constance de finition et le respect d'un calendrier d'approvisionnement saisonnier sont prioritaires.",
+    "keywords": [
+      "confection récurrente",
+      "matières stabilisées",
+      "calendrier saisonnier",
+      "constance de finition",
+      "reprise de production"
+    ]
+  },
+  {
+    "profil_id": "3d9a7f77-1c52-4b8e-9f6a-5e2c7d1b7077",
+    "org": "Forge Module Exemple",
+    "statut": "actif",
+    "secteur": "industrie métallique",
+    "nace_codes": [
+      "25.11",
+      "25.62"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "CE marking"
+    ],
+    "zones": [
+      "Fès",
+      "Meknès"
+    ],
+    "taille": {
+      "effectif": 257,
+      "ca_mad": 182000000,
+      "categorie": "ETI"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "sous-traitant",
+      "exportateur"
+    ],
+    "description": "passage: Groupe métallique synthétique offrant découpe, assemblage et usinage de composants destinés à des équipements industriels, des structures techniques et des applications à cahier de tolérances précis. Il recherche des partenariats de fourniture longue durée avec industriels souhaitant sécuriser un volume constant, une lecture claire des plans et une documentation technique exploitable.",
+    "keywords": [
+      "cahier de tolérances",
+      "découpe industrielle",
+      "lecture de plans",
+      "fourniture longue durée",
+      "documentation technique",
+      "structures techniques"
+    ]
+  },
+  {
+    "profil_id": "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+    "org": "Horizon Solaire Exemple",
+    "statut": "actif",
+    "secteur": "énergie renouvelable",
+    "nace_codes": [
+      "35.11",
+      "43.22"
+    ],
+    "certifications": [
+      "ISO 14001",
+      "CE marking"
+    ],
+    "zones": [
+      "Agadir",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 44,
+      "ca_mad": 23800000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "importateur",
+      "partenaire technologique",
+      "joint-venture"
+    ],
+    "description": "passage: Intégrateur synthétique de solutions photovoltaïques et d'équipements de conversion pour entreprises souhaitant réduire leur dépendance énergétique sur sites d'exploitation ou bâtiments d'activité. L'entreprise valorise des partenariats axés sur la qualité des composants, la configuration technique des installations et l'appui au déploiement dans plusieurs bassins économiques.",
+    "keywords": [
+      "photovoltaïque B2B",
+      "conversion énergétique",
+      "qualité des composants",
+      "déploiement multi-sites",
+      "configuration technique"
+    ]
+  },
+  {
+    "profil_id": "5f4b9d99-7c24-4e1a-a8f1-6d3e2c7b9099",
+    "org": "Culture Maillage Exemple",
+    "statut": "actif",
+    "secteur": "agriculture",
+    "nace_codes": [
+      "01.19",
+      "01.24"
+    ],
+    "certifications": [
+      "Bureau Veritas",
+      "ISO 14001"
+    ],
+    "zones": [
+      "Oujda",
+      "Maghreb"
+    ],
+    "taille": {
+      "effectif": 12,
+      "ca_mad": 4100000,
+      "categorie": "TPE"
+    },
+    "types_partenariat": [
+      "fournisseur",
+      "exportateur",
+      "joint-venture"
+    ],
+    "description": "passage: Exploitation agricole synthétique organisée autour d'une production planifiée et d'un suivi serré des cycles culturaux pour répondre à des engagements de volume sur marchés professionnels. Le profil s'adresse à des partenaires qui recherchent une base d'approvisionnement traçable, une visibilité sur les fenêtres de récolte et une logique d'amélioration progressive des rendements.",
+    "keywords": [
+      "cycles culturaux",
+      "fenêtres de récolte",
+      "base d'approvisionnement",
+      "rendements agricoles",
+      "production planifiée"
+    ]
+  },
+  {
+    "profil_id": "2a6c3e10-9d35-4f7b-b4c2-1e8f5a3d1010",
+    "org": "Canal Marché Exemple",
+    "statut": "actif",
+    "secteur": "commerce et distribution",
+    "nace_codes": [
+      "46.18",
+      "46.90"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "Bureau Veritas"
+    ],
+    "zones": [
+      "Marrakech",
+      "Tétouan"
+    ],
+    "taille": {
+      "effectif": 76,
+      "ca_mad": 42600000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "partenaire commercial"
+    ],
+    "description": "passage: Société synthétique de commerce B2B spécialisée dans l'introduction de nouvelles gammes auprès de revendeurs, comptes intermédiaires et réseaux professionnels nécessitant accompagnement commercial et animation de catalogue. Elle privilégie des partenariats où la différenciation produit, la disponibilité régulière et la structuration des canaux de vente créent un avantage réel sur le terrain.",
+    "keywords": [
+      "animation de catalogue",
+      "introduction de gammes",
+      "canaux de vente",
+      "revendeurs B2B",
+      "différenciation produit"
+    ]
+  },
+  {
+    "profil_id": "6d8e7f11-5b46-4c92-a9d3-7c1e4f2a1111",
+    "org": "Medi Circuit Exemple",
+    "statut": "actif",
+    "secteur": "santé et pharmacie",
+    "nace_codes": [
+      "46.46",
+      "86.90"
+    ],
+    "certifications": [
+      "ISO 27001",
+      "Halal certification"
+    ],
+    "zones": [
+      "Casablanca",
+      "Rabat"
+    ],
+    "taille": {
+      "effectif": 132,
+      "ca_mad": 88400000,
+      "categorie": "PME"
+    },
+    "types_partenariat": [
+      "distributeur",
+      "importateur"
+    ],
+    "description": "passage: Acteur synthétique du secteur santé positionné sur la distribution de références spécialisées et sur l'organisation de flux documentaires sécurisés avec les établissements professionnels. Le profil est pertinent pour des fabricants ou éditeurs de solutions cherchant un relais capable de gérer conformité, formation commerciale et diffusion structurée vers des circuits à forte exigence réglementaire.",
+    "keywords": [
+      "flux documentaires sécurisés",
+      "exigence réglementaire",
+      "références spécialisées",
+      "formation commerciale",
+      "distribution santé"
+    ]
+  }
+]

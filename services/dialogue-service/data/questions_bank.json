@@ -1,0 +1,14 @@
+{
+  "secteur": "Quel est votre secteur d'activité principal ?",
+  "nace": "Connaissez-vous votre code NACE ou NAF ?",
+  "certif": "Votre entreprise possède-t-elle des certifications ISO ?",
+  "zone": "Dans quelle zone géographique cherchez-vous un partenaire ?",
+  "taille": "Quelle est la taille approximative de votre entreprise (employés ou CA en MAD) ?",
+  "partenaire": "Quel type de partenaire recherchez-vous ? (distributeur, sous-traitant, fournisseur...)",
+  "org": "Quel est le nom de votre entreprise ?",
+  "montant": "Quel est le budget prévu pour ce partenariat (en MAD) ?",
+  "duree": "Quelle est la durée souhaitée pour ce partenariat ?",
+  "obligation": "Y a-t-il des conditions ou obligations contractuelles à préciser ?",
+  "exclusivite": "Ce partenariat sera-t-il exclusif sur une zone ou un secteur ?",
+  "confidentialite": "Des informations confidentielles seront-elles partagees ? Un NDA est-il requis ?"
+}

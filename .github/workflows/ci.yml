@@ -1,0 +1,52 @@
+name: verify-source
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    env:
+      HF_LOCAL_FILES_ONLY: "1"
+      RAG_SKIP_STARTUP_WARMUP: "1"
+      MATCHING_PROFILE_SOURCE: json
+      MATCHING_C4_MODE: "off"
+      SUBMISSION_ANOMALY_MODE: "off"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pip check
+      - run: python -m pytest tests/test_rag -q
+      - run: python -m pytest tests/test_matching -q
+      - run: python -m pytest tests/test_scoring -q
+      - run: python -m pytest tests/test_dialogue -q
+      - run: python -m pytest tests -q
+        working-directory: services/nlp-service
+      - run: python -m pytest tests -q
+        working-directory: services/dialogue-service
+
+  frontend-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/dialogue-service/frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: services/dialogue-service/frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build

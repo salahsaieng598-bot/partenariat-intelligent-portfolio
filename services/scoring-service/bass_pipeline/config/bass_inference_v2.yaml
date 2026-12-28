@@ -1,0 +1,153 @@
+model_version: bass-expert-bn-v2.1
+feature_contract_version: bass-feature-contract-v1
+runtime_status: shadow_experimental
+integration_mode: isolated_not_live
+target_semantics: expert_estimate_of_partnership_fit_not_empirically_calibrated_success_probability
+calibrated: false
+state_order: [LOW, MEDIUM, HIGH]
+baseline: 0.50
+sigmoid_scale: 2.00
+
+# Uniform root priors remain an explicit cold-start assumption. No parameter
+# below is estimated from production partnership outcomes.
+root_priors:
+  X1_sector_compatibility: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X2_certification_coverage: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X3_size_balance: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X4_geographic_proximity: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X5_verified_history: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+  X6_semantic_similarity: {LOW: 0.3333333333333333, MEDIUM: 0.3333333333333333, HIGH: 0.3333333333333333}
+
+reputation_given_history:
+  LOW: {LOW: 0.60, MEDIUM: 0.30, HIGH: 0.10}
+  MEDIUM: {LOW: 0.20, MEDIUM: 0.55, HIGH: 0.25}
+  HIGH: {LOW: 0.05, MEDIUM: 0.25, HIGH: 0.70}
+
+partnership_models:
+  sous_traitance:
+    label: Sous-traitance
+    parameter_source: mathematical_draft_expert_table_not_empirically_calibrated
+    rationale: Technical delivery fit, certification coverage, geographic execution capacity, verified history and reputation.
+    aliases:
+      - sous-traitance
+      - sous traitance
+      - sous-traitant
+      - sous traitant
+      - sous-traitant technique
+      - sous traitant technique
+      - sous-traitant industriel
+      - sous traitant industriel
+      - subcontracting
+    expert_fit_parameters:
+      X1_sector_compatibility: {LOW: 0.25, MEDIUM: 0.55, HIGH: 0.85}
+      X2_certification_coverage: {LOW: 0.20, MEDIUM: 0.55, HIGH: 0.88}
+      X3_size_balance: {LOW: 0.40, MEDIUM: 0.65, HIGH: 0.70}
+      X4_geographic_proximity: {LOW: 0.10, MEDIUM: 0.45, HIGH: 0.92}
+      X5_verified_history: {LOW: 0.18, MEDIUM: 0.55, HIGH: 0.90}
+      X6_semantic_similarity: {LOW: 0.25, MEDIUM: 0.52, HIGH: 0.78}
+      X7_verified_reputation: {LOW: 0.20, MEDIUM: 0.58, HIGH: 0.86}
+
+  revendeur:
+    label: Revendeur
+    parameter_source: versioned_domain_expert_assumption_not_empirically_calibrated
+    rationale: Local commercial coverage and trusted execution dominate; certification and size balance remain secondary unless explicitly required.
+    aliases:
+      - revendeur
+      - revendeurs
+      - revendeur agree
+      - revendeur agréé
+      - revendeur exclusif
+      - revendeur local
+      - partenaire revendeur
+      - reseller
+    expert_fit_parameters:
+      X1_sector_compatibility: {LOW: 0.24, MEDIUM: 0.55, HIGH: 0.84}
+      X2_certification_coverage: {LOW: 0.34, MEDIUM: 0.55, HIGH: 0.76}
+      X3_size_balance: {LOW: 0.38, MEDIUM: 0.60, HIGH: 0.73}
+      X4_geographic_proximity: {LOW: 0.12, MEDIUM: 0.50, HIGH: 0.92}
+      X5_verified_history: {LOW: 0.18, MEDIUM: 0.56, HIGH: 0.89}
+      X6_semantic_similarity: {LOW: 0.29, MEDIUM: 0.54, HIGH: 0.81}
+      X7_verified_reputation: {LOW: 0.17, MEDIUM: 0.59, HIGH: 0.89}
+
+  distributeur:
+    label: Distributeur
+    parameter_source: versioned_domain_expert_assumption_not_empirically_calibrated
+    rationale: Distribution capacity, territorial coverage, verified execution history and reputation are the strongest expert signals.
+    aliases:
+      - distributeur
+      - distributeurs
+      - distributeur agree
+      - distributeur agréé
+      - distributeur exclusif
+      - distributeur regional
+      - distributeur régional
+      - partenaire de distribution
+      - distribution
+    expert_fit_parameters:
+      X1_sector_compatibility: {LOW: 0.24, MEDIUM: 0.55, HIGH: 0.84}
+      X2_certification_coverage: {LOW: 0.24, MEDIUM: 0.56, HIGH: 0.86}
+      X3_size_balance: {LOW: 0.16, MEDIUM: 0.55, HIGH: 0.90}
+      X4_geographic_proximity: {LOW: 0.12, MEDIUM: 0.50, HIGH: 0.91}
+      X5_verified_history: {LOW: 0.17, MEDIUM: 0.56, HIGH: 0.90}
+      X6_semantic_similarity: {LOW: 0.31, MEDIUM: 0.54, HIGH: 0.79}
+      X7_verified_reputation: {LOW: 0.16, MEDIUM: 0.59, HIGH: 0.91}
+
+  integrateur:
+    label: Integrateur
+    parameter_source: versioned_domain_expert_assumption_not_empirically_calibrated
+    rationale: Technical-sector compatibility and semantic fit dominate, followed by required certifications and verified delivery evidence.
+    aliases:
+      - integrateur
+      - intégrateur
+      - integrateur industriel
+      - intégrateur industriel
+      - integrateur logiciel
+      - intégrateur logiciel
+      - integrateur logiciel industriel
+      - intégrateur logiciel industriel
+      - integrateur erp
+      - intégrateur erp
+      - integrateur mes
+      - intégrateur mes
+      - partenaire integrateur
+      - partenaire intégrateur
+      - prestataire integration
+      - prestataire intégration
+      - prestataire technique specialise en systemes d information ou integration logicielle
+      - prestataire technique spécialisé en systèmes d information ou intégration logicielle
+    expert_fit_parameters:
+      X1_sector_compatibility: {LOW: 0.14, MEDIUM: 0.52, HIGH: 0.93}
+      X2_certification_coverage: {LOW: 0.17, MEDIUM: 0.55, HIGH: 0.91}
+      X3_size_balance: {LOW: 0.38, MEDIUM: 0.60, HIGH: 0.72}
+      X4_geographic_proximity: {LOW: 0.30, MEDIUM: 0.55, HIGH: 0.79}
+      X5_verified_history: {LOW: 0.16, MEDIUM: 0.56, HIGH: 0.91}
+      X6_semantic_similarity: {LOW: 0.12, MEDIUM: 0.52, HIGH: 0.95}
+      X7_verified_reputation: {LOW: 0.19, MEDIUM: 0.58, HIGH: 0.88}
+
+  fournisseur:
+    label: Fournisseur
+    parameter_source: versioned_domain_expert_assumption_not_empirically_calibrated
+    rationale: Supplier fit emphasizes sector and compliance coverage, geographic reach, organizational-capacity proxy through size balance, and verified history and reputation.
+    aliases:
+      - fournisseur
+      - fournisseurs
+      - fournisseur industriel
+      - fournisseur technique
+      - fournisseur local
+      - fournisseur regional
+      - fournisseur régional
+      - fournisseur agree
+      - fournisseur agréé
+      - fournisseur d equipements
+      - fournisseur d'équipements
+      - partenaire fournisseur
+      - supplier
+      - supply partner
+    expert_fit_parameters:
+      X1_sector_compatibility: {LOW: 0.16, MEDIUM: 0.53, HIGH: 0.91}
+      X2_certification_coverage: {LOW: 0.12, MEDIUM: 0.52, HIGH: 0.94}
+      X3_size_balance: {LOW: 0.20, MEDIUM: 0.56, HIGH: 0.88}
+      X4_geographic_proximity: {LOW: 0.18, MEDIUM: 0.54, HIGH: 0.88}
+      X5_verified_history: {LOW: 0.13, MEDIUM: 0.54, HIGH: 0.93}
+      X6_semantic_similarity: {LOW: 0.24, MEDIUM: 0.54, HIGH: 0.84}
+      X7_verified_reputation: {LOW: 0.12, MEDIUM: 0.56, HIGH: 0.94}

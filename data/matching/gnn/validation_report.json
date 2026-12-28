@@ -1,0 +1,175 @@
+{
+  "output_space": "scripts/data_generation/output",
+  "source_file_not_modified": true,
+  "total_profiles": 90,
+  "moroccan_profiles": 75,
+  "foreign_profiles": 15,
+  "distribution_by_sector": {
+    "BTP et construction": 7,
+    "agriculture": 7,
+    "agroalimentaire": 10,
+    "commerce et distribution": 10,
+    "industrie métallique": 9,
+    "informatique et IT": 8,
+    "logistique industrielle": 7,
+    "santé et pharmacie": 10,
+    "textile et habillement": 9,
+    "transport routier": 6,
+    "énergie renouvelable": 7
+  },
+  "distribution_by_country": {
+    "Côte d’Ivoire": 1,
+    "Espagne": 2,
+    "France": 2,
+    "Italie": 2,
+    "Maroc": 75,
+    "Portugal": 2,
+    "Sénégal": 1,
+    "Turquie": 2,
+    "Égypte": 2,
+    "Émirats arabes unis": 1
+  },
+  "distribution_by_zone": {
+    "Agadir": 19,
+    "Casablanca": 30,
+    "Fès": 13,
+    "Maghreb": 24,
+    "Marrakech": 14,
+    "Meknès": 15,
+    "Oujda": 11,
+    "Rabat": 22,
+    "Tanger": 23,
+    "Tétouan": 11
+  },
+  "total_edges": 140,
+  "average_partners_per_profile": 3.111,
+  "degree_min": 1,
+  "degree_max": 12,
+  "degree_mean": 3.111,
+  "isolated_nodes_count": 0,
+  "connected_components_count": 1,
+  "connected_components_sizes": [
+    90
+  ],
+  "maroc_maroc_edges": 105,
+  "maroc_foreign_edges": 35,
+  "foreign_foreign_edges": 0,
+  "relationship_type_distribution": {
+    "distribution": 47,
+    "export": 11,
+    "import": 18,
+    "rd": 11,
+    "sous_traitance": 53
+  },
+  "id_checks": {
+    "unique_ids": true,
+    "missing_partner_references_count": 0,
+    "missing_partner_references": [],
+    "self_references_count": 0,
+    "self_references": [],
+    "asymmetric_references_count": 0,
+    "asymmetric_references": [],
+    "empty_partnered_with_count": 0,
+    "empty_partnered_with": []
+  },
+  "compatibility_checks": {
+    "schema_issues_count": 0,
+    "schema_issues": [],
+    "only_added_fields_to_existing_profiles": [
+      "pays",
+      "partnered_with"
+    ],
+    "existing_profile_ids_preserved": true
+  },
+  "foreign_connectivity_checks": {
+    "Iberia Fresh Import Exemple": {
+      "pays": "Espagne",
+      "moroccan_partner_count": 3,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Lyon Med Devices Exemple": {
+      "pays": "France",
+      "moroccan_partner_count": 3,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Porto Solar Components Exemple": {
+      "pays": "Portugal",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Milano Textile Orders Exemple": {
+      "pays": "Italie",
+      "moroccan_partner_count": 3,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Anatolia Machinery Supply Exemple": {
+      "pays": "Turquie",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Dubai Smart Trade Exemple": {
+      "pays": "Émirats arabes unis",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Cairo Agro Inputs Exemple": {
+      "pays": "Égypte",
+      "moroccan_partner_count": 3,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Dakar Logistics Gateway Exemple": {
+      "pays": "Sénégal",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Abidjan Retail Partners Exemple": {
+      "pays": "Côte d’Ivoire",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Barcelona Fleet Tech Exemple": {
+      "pays": "Espagne",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Marseille Pharma Access Exemple": {
+      "pays": "France",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Izmir Apparel Source Exemple": {
+      "pays": "Turquie",
+      "moroccan_partner_count": 3,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Lisbon Green Finance Tech Exemple": {
+      "pays": "Portugal",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Napoli Food Distribution Exemple": {
+      "pays": "Italie",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    },
+    "Nile Health Distribution Exemple": {
+      "pays": "Égypte",
+      "moroccan_partner_count": 2,
+      "all_partners_are_moroccan_or_market_linked": true
+    }
+  },
+  "anti_redundancy_checks": {
+    "duplicate_exact_combinations_sector_zones_certifications_types_count": 0,
+    "duplicate_exact_combinations_sector_zones_certifications_types": [],
+    "duplicate_exact_combinations_with_category_count": 0,
+    "duplicate_exact_combinations_with_category": [],
+    "potentially_too_similar_profiles_count": 0,
+    "potentially_too_similar_profiles": [],
+    "new_profiles_quasi_copy_confirmation": true
+  },
+  "notes": [
+    "Les relations partnered_with sont symétriques dans le fichier enrichi.",
+    "Les profils étrangers ont chacun au moins deux partenaires marocains.",
+    "Aucun code de service ni code GNN n’a été généré."
+  ]
+}

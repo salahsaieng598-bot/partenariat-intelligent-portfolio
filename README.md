@@ -6,7 +6,7 @@
 
 *Real offer-workspace capture from the project's prototype presentation.*
 
-> **Portfolio scope:** This public repository documents the project. The implementation, trained models, and curated legal corpus are in a separate private handoff. This repository alone cannot run the application. Source access requires permission from the relevant rights holder.
+> **Source scope:** This repository contains the application source, tests, and synthetic matching fixtures. Trained model weights, generated indexes, runtime databases, and the curated legal corpus are distributed separately. A complete local run needs those assets and the required local services.
 
 ## At a glance
 
@@ -35,7 +35,7 @@ The prototype makes that sequence inspectable: collect a complete offer, extract
 
 *Real advisory-chat capture from the project's prototype presentation. The read-only role is visible in the interface.*
 
-These are archived captures from the project presentation. A fresh capture could not be completed during this documentation pass because the local browser could not reach the development server.
+These two images are archived captures from the project presentation. The landing page was also checked in a local browser during source review.
 
 ## System architecture
 
@@ -103,15 +103,17 @@ See [data pipelines](docs/data-pipeline.md) and [workflows](docs/workflows.md) f
 
 ## Repository structure
 
-The private source tree contains `services/dialogue-service/`, `services/nlp-service/`, `services/matching-service/`, `services/rag/`, `services/scoring-service/`, `api/routes/`, `data/`, and `tests/`. This public portfolio contains documentation and screenshots only. The [source map](docs/architecture.md#source-map) identifies key implementation files.
+The source tree contains [`services/dialogue-service/`](services/dialogue-service/), [`services/nlp-service/`](services/nlp-service/), [`services/matching-service/`](services/matching-service/), [`services/rag/`](services/rag/), [`services/scoring-service/`](services/scoring-service/), [`api/routes/`](api/routes/), [`data/matching/`](data/matching/), and [`tests/`](tests/). The [source map](docs/architecture.md#source-map) identifies key implementation files.
 
 ## Installation and local execution
 
-With the authorized source package and separate runtime assets, the verified Windows setup uses Python 3.13, Node 22, npm, and Ollama. From the **private source root**, `setup.ps1` installs dependencies and assets, builds the frontend, starts services, indexes the supplied fixtures and corpus, and performs functional checks. `start.ps1`, `status.ps1`, `verify.ps1`, and `stop.ps1` support later local sessions. After successful setup, the app is at `http://127.0.0.1:8000/`. The public portfolio does not include these scripts or assets.
+For a frontend preview, install Node 22 and npm, then run `npm ci` and `npm run dev` from `services/dialogue-service/frontend/`. Open `http://127.0.0.1:5173/` to see the landing page. Authenticated workspaces need the Dialogue API and a local account.
+
+For a complete Windows run, the verified setup uses Python 3.13, Node 22, npm, Ollama, and the separately supplied runtime assets. From the source root, `setup.ps1` installs dependencies, builds the frontend, starts services, indexes the supplied fixtures and corpus, and performs functional checks. `start.ps1`, `status.ps1`, `verify.ps1`, and `stop.ps1` support later local sessions. After successful setup, the app is at `http://127.0.0.1:8000/`. The runtime package is not part of this repository.
 
 ## Testing and validation
 
-This documentation pass reran all six Python suites: **549 tests and 11 subtests passed**. The frontend build also passed, with a non-blocking JavaScript bundle-size warning. An earlier fresh-environment handoff additionally recorded healthy checks for five APIs, NER inference, matching retrieval, hybrid RAG search, and a source-backed NDA draft with NLI validation. Those are prototype checks, not measured real-world matching quality. During this documentation pass, Vite started locally, but a new browser end-to-end check could not be completed because the browser could not reach its port.
+The source-only review copy passed **546 Python tests and 11 subtests**, with 3 tests skipped. The complete handoff snapshot, with its separate assets, passed 549 tests and 11 subtests. The frontend build passed after dependency updates; `npm audit` reported zero vulnerabilities. The build still reports a non-blocking bundle-size warning. The complete handoff also recorded healthy checks for five APIs, NER inference, matching retrieval, hybrid RAG search, and a source-backed NDA draft with NLI validation. Those are prototype checks, not measured real-world matching quality. The landing page was checked in a local browser during source review.
 
 ## Engineering challenges and solutions
 

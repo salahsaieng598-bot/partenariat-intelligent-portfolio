@@ -1,0 +1,60 @@
+contract_version: bass-feature-contract-v1
+runtime_status: feature_contract_only
+integration_mode: isolated_not_live
+target_semantics: expert_estimate_of_partnership_fit_not_empirically_calibrated_success_probability
+missing_data_policy: unknown_never_low
+history_decay_lambda: 0.05
+
+reputation_weights:
+  average_rating: 0.50
+  on_time_rate: 0.30
+  quality_rating: 0.20
+
+variables:
+  X1_sector_compatibility:
+    label: Sector and NACE compatibility
+    direction: higher_is_better
+    boundaries: [0.30, 0.70]
+    raw_min: 0.0
+    raw_max: 1.0
+  X2_certification_coverage:
+    label: Coverage of certifications required by the offer
+    direction: higher_is_better
+    boundaries: [0.20, 0.60]
+    raw_min: 0.0
+    raw_max: 1.0
+  X3_size_balance:
+    label: Requester-candidate size balance
+    direction: higher_is_better
+    boundaries: [0.10, 0.50]
+    raw_min: 0.0
+    raw_max: 1.0
+  X4_geographic_proximity:
+    label: Distance to the offer target area in kilometres
+    direction: lower_is_better
+    boundaries: [100.0, 500.0]
+    raw_min: 0.0
+  X5_verified_history:
+    label: Time-decayed verified partnership success rate
+    direction: higher_is_better
+    boundaries: [0.35, 0.65]
+    raw_min: 0.0
+    raw_max: 1.0
+  X6_semantic_similarity:
+    label: E5 offer-candidate semantic similarity
+    direction: higher_is_better
+    boundaries: [0.40, 0.70]
+    raw_min: 0.0
+    raw_max: 1.0
+  X7_verified_reputation:
+    label: Aggregated verified reputation on a 0-5 scale
+    direction: higher_is_better
+    boundaries: [3.00, 4.00]
+    raw_min: 0.0
+    raw_max: 5.0
+
+inference_status:
+  bayesian_network: implemented_isolated_shadow
+  conditional_probability_tables: implemented_isolated_shadow
+  final_probability: expert_fit_only_not_calibrated
+  shap: not_implemented

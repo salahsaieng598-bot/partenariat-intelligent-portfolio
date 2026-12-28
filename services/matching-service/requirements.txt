@@ -1,0 +1,9 @@
+fastapi==0.136.1
+pydantic==2.12.5
+uvicorn==0.42.0
+chromadb==1.5.5
+sentence-transformers==5.3.0
+rank-bm25==0.2.2
+# C4 GNN layer only (isolated, CPU): torch-native GraphSAGE, no torch-geometric.
+torch>=2.4,<3
+numpy>=1.26

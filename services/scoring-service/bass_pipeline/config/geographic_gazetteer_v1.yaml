@@ -1,0 +1,105 @@
+version: bass-geographic-gazetteer-v1
+scope: approximate_city_centroids_for_auditable_shadow_scoring
+provenance: manually_versioned_internal_reference_not_authoritative_geocoding
+
+places:
+  - name: Casablanca
+    country_code: MA
+    latitude: 33.5731
+    longitude: -7.5898
+    aliases: [casablanca, casa]
+  - name: Rabat
+    country_code: MA
+    latitude: 34.0209
+    longitude: -6.8416
+    aliases: [rabat]
+  - name: Sale
+    country_code: MA
+    latitude: 34.0531
+    longitude: -6.7985
+    aliases: [sale]
+  - name: Tanger
+    country_code: MA
+    latitude: 35.7595
+    longitude: -5.8340
+    aliases: [tanger, tangier]
+  - name: Fes
+    country_code: MA
+    latitude: 34.0331
+    longitude: -5.0003
+    aliases: [fes, fez]
+  - name: Meknes
+    country_code: MA
+    latitude: 33.8935
+    longitude: -5.5473
+    aliases: [meknes]
+  - name: Marrakech
+    country_code: MA
+    latitude: 31.6295
+    longitude: -7.9811
+    aliases: [marrakech, marrakesh]
+  - name: Agadir
+    country_code: MA
+    latitude: 30.4278
+    longitude: -9.5981
+    aliases: [agadir]
+  - name: Kenitra
+    country_code: MA
+    latitude: 34.2610
+    longitude: -6.5802
+    aliases: [kenitra]
+  - name: Tetouan
+    country_code: MA
+    latitude: 35.5889
+    longitude: -5.3626
+    aliases: [tetouan]
+  - name: Oujda
+    country_code: MA
+    latitude: 34.6814
+    longitude: -1.9086
+    aliases: [oujda]
+  - name: Mohammedia
+    country_code: MA
+    latitude: 33.6861
+    longitude: -7.3830
+    aliases: [mohammedia]
+  - name: El Jadida
+    country_code: MA
+    latitude: 33.2316
+    longitude: -8.5007
+    aliases: [el jadida, jadida]
+  - name: Settat
+    country_code: MA
+    latitude: 33.0010
+    longitude: -7.6166
+    aliases: [settat]
+  - name: Nador
+    country_code: MA
+    latitude: 35.1681
+    longitude: -2.9335
+    aliases: [nador]
+  - name: Safi
+    country_code: MA
+    latitude: 32.2994
+    longitude: -9.2372
+    aliases: [safi]
+  - name: Beni Mellal
+    country_code: MA
+    latitude: 32.3373
+    longitude: -6.3498
+    aliases: [beni mellal]
+  - name: Khouribga
+    country_code: MA
+    latitude: 32.8860
+    longitude: -6.9092
+    aliases: [khouribga]
+  - name: Laayoune
+    country_code: MA
+    latitude: 27.1536
+    longitude: -13.2033
+    aliases: [laayoune, el aaiun]
+  - name: Dakhla
+    country_code: MA
+    latitude: 23.6848
+    longitude: -15.9580
+    aliases: [dakhla]

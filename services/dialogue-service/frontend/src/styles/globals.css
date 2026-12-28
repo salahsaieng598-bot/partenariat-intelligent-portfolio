@@ -1,0 +1,316 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* ------------------------------------------------------------------ *
+ * Design tokens — Linear / Vercel dark-SaaS system
+ * Dark is the primary surface; light is a faithful inverse.
+ * ------------------------------------------------------------------ */
+
+:root {
+  --radius: 0.625rem;
+
+  /* Light theme ---------------------------------------------------- */
+  --background: #fafafa;
+  --foreground: #18181b;
+
+  --card: #ffffff;
+  --card-foreground: #18181b;
+
+  --popover: #ffffff;
+  --popover-foreground: #18181b;
+
+  --primary: #5b53e0;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f4f4f5;
+  --secondary-foreground: #27272a;
+
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+
+  --accent: #f4f4f5;
+  --accent-foreground: #27272a;
+
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  --success: #16a34a;
+  --warning: #d97706;
+
+  --border: #e7e7ea;
+  --input: #e4e4e7;
+  --ring: #5b53e0;
+
+  --chart-1: #5b53e0;
+  --chart-2: #2563eb;
+  --chart-3: #c2700f;
+  --chart-4: #b3402f;
+  --chart-5: #15803d;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #27272a;
+  --sidebar-primary: #5b53e0;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f4f4f5;
+  --sidebar-accent-foreground: #18181b;
+  --sidebar-border: #e7e7ea;
+  --sidebar-ring: #5b53e0;
+}
+
+.dark {
+  /* Dark theme (primary) ------------------------------------------ */
+  --background: #0a0a0b;
+  --foreground: #ededef;
+
+  --card: #121214;
+  --card-foreground: #ededef;
+
+  --popover: #161618;
+  --popover-foreground: #ededef;
+
+  --primary: #6e66f0;
+  --primary-foreground: #ffffff;
+
+  --secondary: #1a1a1d;
+  --secondary-foreground: #ededef;
+
+  --muted: #161618;
+  --muted-foreground: #8a8a90;
+
+  --accent: #1f1f23;
+  --accent-foreground: #ededef;
+
+  --destructive: #f0494f;
+  --destructive-foreground: #ffffff;
+
+  --success: #3dd68c;
+  --warning: #f5a524;
+
+  --border: #242427;
+  --input: #2a2a2e;
+  --ring: #6e66f0;
+
+  --chart-1: #6e66f0;
+  --chart-2: #4f9cf9;
+  --chart-3: #f5a524;
+  --chart-4: #f0494f;
+  --chart-5: #3dd68c;
+
+  --sidebar: #0c0c0e;
+  --sidebar-foreground: #c9c9ce;
+  --sidebar-primary: #6e66f0;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1a1a1d;
+  --sidebar-accent-foreground: #ededef;
+  --sidebar-border: #1e1e21;
+  --sidebar-ring: #6e66f0;
+}
+
+/* ------------------------------------------------------------------ *
+ * Tailwind theme mapping
+ * ------------------------------------------------------------------ */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: 'Inter', 'Inter Variable', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'JetBrains Mono Variable', ui-monospace,
+    'SFMono-Regular', Menlo, monospace;
+}
+
+/* ------------------------------------------------------------------ *
+ * Base layer
+ * ------------------------------------------------------------------ */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    color-scheme: light dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv11', 'ss01';
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Refined, low-profile scrollbars to match the dark aesthetic. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted-foreground);
+    background-clip: content-box;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * Utilities
+ * ------------------------------------------------------------------ */
+
+@utility tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-grid {
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+}
+
+/* Markdown rendered inside chat bubbles and advisory replies. */
+.markdown-content > :first-child {
+  margin-top: 0;
+}
+.markdown-content > :last-child {
+  margin-bottom: 0;
+}
+.markdown-content p {
+  margin: 0 0 0.65rem;
+}
+.markdown-content ul,
+.markdown-content ol {
+  margin: 0 0 0.65rem;
+  padding-left: 1.25rem;
+}
+.markdown-content ul {
+  list-style: disc;
+}
+.markdown-content ol {
+  list-style: decimal;
+}
+.markdown-content li {
+  margin: 0.15rem 0;
+}
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  font-weight: 600;
+  margin: 0.9rem 0 0.45rem;
+  line-height: 1.3;
+}
+.markdown-content h1 {
+  font-size: 1.05rem;
+}
+.markdown-content h2 {
+  font-size: 1rem;
+}
+.markdown-content h3 {
+  font-size: 0.925rem;
+}
+.markdown-content a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.markdown-content code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--muted);
+  padding: 0.1rem 0.35rem;
+  border-radius: var(--radius-sm);
+}
+.markdown-content pre {
+  background: var(--muted);
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  margin: 0 0 0.65rem;
+}
+.markdown-content pre code {
+  background: transparent;
+  padding: 0;
+}
+.markdown-content strong {
+  font-weight: 600;
+}
+.markdown-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 0.65rem;
+  font-size: 0.85em;
+}
+.markdown-content th,
+.markdown-content td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+.markdown-content blockquote {
+  border-left: 2px solid var(--border);
+  padding-left: 0.85rem;
+  color: var(--muted-foreground);
+  margin: 0 0 0.65rem;
+}

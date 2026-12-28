@@ -1,0 +1,842 @@
+[
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "5b8e2d4c-1f63-4a79-9c15-6d3f7a1e0134",
+    "relation_type": "distribution",
+    "justification": "Desserte commerciale et tournées pour réseaux de vente."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "62c8e1a9-3d47-4b5f-8c2a-7e1d9f4b2cc0",
+    "relation_type": "distribution",
+    "justification": "Desserte commerciale et tournées pour réseaux de vente."
+  },
+  {
+    "source_profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "target_profil_id": "95673136-9c5f-54c3-acd6-5153eae6074c",
+    "relation_type": "distribution",
+    "justification": "Distribution ou relais commercial pour collections, uniformes et séries textiles."
+  },
+  {
+    "source_profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "target_profil_id": "a4fc191f-4522-5017-bf9d-627511b62afb",
+    "relation_type": "distribution",
+    "justification": "Distribution ou relais commercial pour collections, uniformes et séries textiles."
+  },
+  {
+    "source_profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "target_profil_id": "d584aa78-9b32-5651-852c-24c8f3a7c30d",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "target_profil_id": "ede1c440-c4ff-5ddc-8afc-51ac7fd4d73e",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "3a7c1e5d-9f42-4b86-a6d3-5c8e2f4b9023",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "3f12b61a-2a6a-44c1-bbf5-6f0c3d8f7e53",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "4f7b1c99-6d24-4a8e-b2f1-5c9d3e2a5899",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "5f2b9c33-1d76-4e9a-8c4f-2a7d6e1f9233",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "6a9d3c2e-1b8f-4f71-a0d7-5c2e8b4f9a12",
+    "relation_type": "distribution",
+    "justification": "Desserte commerciale et tournées pour réseaux de vente."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "91b5d6e4-2c18-4f9e-b3d1-5a7c8e2f1bb9",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "9c7e3d33-5a21-4f90-8d4b-1f6a2c7b3033",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "9f2b4d6c-8a15-4e7f-b2c9-3d6e1a8f0da9",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "d584aa78-9b32-5651-852c-24c8f3a7c30d",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "ede1c440-c4ff-5ddc-8afc-51ac7fd4d73e",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "265d71e3-fec3-5ec1-b86e-20916a661e17",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "2a6c3e10-9d35-4f7b-b4c2-1e8f5a3d1010",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "2b7e4c9d-5f30-4a81-8d6f-7c1e9b3d0eb0",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "5b8e2d4c-1f63-4a79-9c15-6d3f7a1e0134",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "62c8e1a9-3d47-4b5f-8c2a-7e1d9f4b2cc0",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "2a6c3e10-9d35-4f7b-b4c2-1e8f5a3d1010",
+    "target_profil_id": "95673136-9c5f-54c3-acd6-5153eae6074c",
+    "relation_type": "distribution",
+    "justification": "Distribution ou relais commercial pour collections, uniformes et séries textiles."
+  },
+  {
+    "source_profil_id": "2b7e4c9d-5f30-4a81-8d6f-7c1e9b3d0eb0",
+    "target_profil_id": "ede1c440-c4ff-5ddc-8afc-51ac7fd4d73e",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "3c1b7e5d-8f24-46d2-bf36-91e7c0a5d243",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "4f7b1c99-6d24-4a8e-b2f1-5c9d3e2a5899",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "5b8e2d4c-1f63-4a79-9c15-6d3f7a1e0134",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "5b8e2d4c-1f63-4a79-9c15-6d3f7a1e0134",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "5c8d1f3a-6e27-4b90-a5d1-8f2c7e4b1fc1",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "5e9f2b7c-4a56-4d1e-9b8f-2c6d7a3e1dd1",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "62c8e1a9-3d47-4b5f-8c2a-7e1d9f4b2cc0",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "6d8e7f11-5b46-4c92-a9d3-7c1e4f2a1111",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "6f1a8c3d-2e47-4b95-9d62-7a4c1e5f6089",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Distribution ou relais commercial pour collections, uniformes et séries textiles."
+  },
+  {
+    "source_profil_id": "6f1b9e22-3c64-4d8a-b7f2-8a1d5c3e2022",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "distribution",
+    "justification": "Desserte commerciale et tournées pour réseaux de vente."
+  },
+  {
+    "source_profil_id": "7a4e2c9d-1f63-4b8a-9d25-5e1b7c3f2045",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "distribution",
+    "justification": "Desserte commerciale et tournées pour réseaux de vente."
+  },
+  {
+    "source_profil_id": "7b5c1e66-2d48-4f91-a6d5-3e8f2c9a6066",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Distribution ou relais commercial pour collections, uniformes et séries textiles."
+  },
+  {
+    "source_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "target_profil_id": "8b6f2a66-9c31-4e0b-b8d7-4a2e9c6f2566",
+    "relation_type": "distribution",
+    "justification": "Distribution ou relais commercial pour collections, uniformes et séries textiles."
+  },
+  {
+    "source_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "target_profil_id": "91b5d6e4-2c18-4f9e-b3d1-5a7c8e2f1bb9",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "distribution",
+    "justification": "Débouchés commerciaux pour volumes agricoles calibrés."
+  },
+  {
+    "source_profil_id": "9c7e3d33-5a21-4f90-8d4b-1f6a2c7b3033",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "a4fc191f-4522-5017-bf9d-627511b62afb",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Relais commercial commun entre ateliers marocains et débouchés export."
+  },
+  {
+    "source_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Relais de diffusion pour produits ou dispositifs soumis à suivi documentaire."
+  },
+  {
+    "source_profil_id": "c8e7a4b5-6f91-4d37-8d84-3b7f2e1c8a86",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "distribution",
+    "justification": "Relais commercial pour collections et uniformes produits localement."
+  },
+  {
+    "source_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "distribution",
+    "justification": "Mise sur marché et réseau commercial pour références alimentaires."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "50c1dfce-7def-576f-af91-8861db2f2b04",
+    "relation_type": "export",
+    "justification": "Corridors Maroc-Afrique de l’Ouest pour lots documentés."
+  },
+  {
+    "source_profil_id": "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910",
+    "target_profil_id": "67212707-fbb0-5b28-a4eb-a5ea3789d357",
+    "relation_type": "export",
+    "justification": "Relation commerciale Émirats arabes unis-Maroc cohérente avec commerce et distribution et commerce et distribution."
+  },
+  {
+    "source_profil_id": "1ec2c5cd-d037-5cde-8b88-25d8a0e4ce3f",
+    "target_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "relation_type": "export",
+    "justification": "Export de produits marocains conditionnés vers circuits ibériques."
+  },
+  {
+    "source_profil_id": "1ec2c5cd-d037-5cde-8b88-25d8a0e4ce3f",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "export",
+    "justification": "Légumes calibrés marocains pour circuits ibériques."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "7531de46-3eaf-5626-9759-60fd1560f2f7",
+    "relation_type": "export",
+    "justification": "Lots alimentaires différenciés pour distributeur italien."
+  },
+  {
+    "source_profil_id": "50c1dfce-7def-576f-af91-8861db2f2b04",
+    "target_profil_id": "7c7b9f2d-6f7e-4c3d-9d9a-2a6a6e0d5f31",
+    "relation_type": "export",
+    "justification": "Relation commerciale Sénégal-Maroc cohérente avec logistique industrielle et logistique industrielle."
+  },
+  {
+    "source_profil_id": "5b8e2d4c-1f63-4a79-9c15-6d3f7a1e0134",
+    "target_profil_id": "67212707-fbb0-5b28-a4eb-a5ea3789d357",
+    "relation_type": "export",
+    "justification": "Relation commerciale Émirats arabes unis-Maroc cohérente avec commerce et distribution et commerce et distribution."
+  },
+  {
+    "source_profil_id": "6ff3bd96-105d-5f54-96d7-c9d98519f4d4",
+    "target_profil_id": "86b01b0a-c7ad-59e5-85d3-a129706983d7",
+    "relation_type": "export",
+    "justification": "Partage de gammes techniques entre distributeurs Maroc et Afrique de l’Ouest."
+  },
+  {
+    "source_profil_id": "95673136-9c5f-54c3-acd6-5153eae6074c",
+    "target_profil_id": "9a984e44-ccc3-56a3-865c-25ad0adfe1f8",
+    "relation_type": "export",
+    "justification": "Finitions textiles export pour séries capsules italiennes."
+  },
+  {
+    "source_profil_id": "9a984e44-ccc3-56a3-865c-25ad0adfe1f8",
+    "target_profil_id": "a4fc191f-4522-5017-bf9d-627511b62afb",
+    "relation_type": "export",
+    "justification": "Qualification commandes et coordination export pour donneur d’ordre italien."
+  },
+  {
+    "source_profil_id": "9a984e44-ccc3-56a3-865c-25ad0adfe1f8",
+    "target_profil_id": "e6ae74fc-63bf-5dce-82e6-95ea4da445b3",
+    "relation_type": "export",
+    "justification": "Interface commerciale entre ateliers marocains et donneur d’ordre italien."
+  },
+  {
+    "source_profil_id": "1ec2c5cd-d037-5cde-8b88-25d8a0e4ce3f",
+    "target_profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "relation_type": "import",
+    "justification": "Relation commerciale Espagne-Maroc cohérente avec agroalimentaire et agroalimentaire."
+  },
+  {
+    "source_profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "target_profil_id": "7531de46-3eaf-5626-9759-60fd1560f2f7",
+    "relation_type": "import",
+    "justification": "Relation commerciale Italie-Maroc cohérente avec agroalimentaire et agroalimentaire."
+  },
+  {
+    "source_profil_id": "3eae044a-c815-5e9a-b306-86a77bed8601",
+    "target_profil_id": "6d8e7f11-5b46-4c92-a9d3-7c1e4f2a1111",
+    "relation_type": "import",
+    "justification": "Relation commerciale France-Maroc cohérente avec santé et pharmacie et santé et pharmacie."
+  },
+  {
+    "source_profil_id": "43c67a66-8f3e-5e9e-8d93-3fc5d04518ec",
+    "target_profil_id": "600f9848-f444-5131-80e7-a03962166c71",
+    "relation_type": "import",
+    "justification": "Import de composants photovoltaïques pour pompage solaire agricole."
+  },
+  {
+    "source_profil_id": "4a6e9b20-c1d8-4f3a-8b57-2e9c6d1f8a87",
+    "target_profil_id": "e63f3e4a-4800-5cc9-aab4-16a7f28814a8",
+    "relation_type": "import",
+    "justification": "Relation commerciale Turquie-Maroc cohérente avec industrie métallique et industrie métallique."
+  },
+  {
+    "source_profil_id": "5e9f2b7c-4a56-4d1e-9b8f-2c6d7a3e1dd1",
+    "target_profil_id": "81c576b8-bb29-5c0e-966b-7e97de3d875d",
+    "relation_type": "import",
+    "justification": "Relation commerciale France-Maroc cohérente avec santé et pharmacie et santé et pharmacie."
+  },
+  {
+    "source_profil_id": "600f9848-f444-5131-80e7-a03962166c71",
+    "target_profil_id": "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+    "relation_type": "import",
+    "justification": "Relation commerciale Portugal-Maroc cohérente avec énergie renouvelable et énergie renouvelable."
+  },
+  {
+    "source_profil_id": "62c8e1a9-3d47-4b5f-8c2a-7e1d9f4b2cc0",
+    "target_profil_id": "6ff3bd96-105d-5f54-96d7-c9d98519f4d4",
+    "relation_type": "import",
+    "justification": "Relation commerciale Côte d’Ivoire-Maroc cohérente avec commerce et distribution et commerce et distribution."
+  },
+  {
+    "source_profil_id": "7e4b1c9d-2a58-4f90-b7d6-1c5e8a3f1245",
+    "target_profil_id": "81c576b8-bb29-5c0e-966b-7e97de3d875d",
+    "relation_type": "import",
+    "justification": "Relation commerciale France-Maroc cohérente avec santé et pharmacie et santé et pharmacie."
+  },
+  {
+    "source_profil_id": "81c576b8-bb29-5c0e-966b-7e97de3d875d",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "import",
+    "justification": "Import de dispositifs CE avec support de formation clinique."
+  },
+  {
+    "source_profil_id": "91b5d6e4-2c18-4f9e-b3d1-5a7c8e2f1bb9",
+    "target_profil_id": "faeb4c93-e07e-58b7-af4e-5604ee829181",
+    "relation_type": "import",
+    "justification": "Relation commerciale Égypte-Maroc cohérente avec agriculture et agriculture."
+  },
+  {
+    "source_profil_id": "95673136-9c5f-54c3-acd6-5153eae6074c",
+    "target_profil_id": "f9efd8ae-3363-56ae-82ef-163b04708496",
+    "relation_type": "import",
+    "justification": "Sourcing de tissus et accessoires turcs pour transformation au Maroc."
+  },
+  {
+    "source_profil_id": "9c6c67af-6045-53c6-adb9-1f27cfcf9134",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "import",
+    "justification": "Relation commerciale Égypte-Maroc cohérente avec santé et pharmacie et santé et pharmacie."
+  },
+  {
+    "source_profil_id": "9f2b4d6c-8a15-4e7f-b2c9-3d6e1a8f0da9",
+    "target_profil_id": "faeb4c93-e07e-58b7-af4e-5604ee829181",
+    "relation_type": "import",
+    "justification": "Relation commerciale Égypte-Maroc cohérente avec agriculture et agriculture."
+  },
+  {
+    "source_profil_id": "a4fc191f-4522-5017-bf9d-627511b62afb",
+    "target_profil_id": "f9efd8ae-3363-56ae-82ef-163b04708496",
+    "relation_type": "import",
+    "justification": "Relation commerciale Turquie-Maroc cohérente avec textile et habillement et textile et habillement."
+  },
+  {
+    "source_profil_id": "d2f7a3c6-9b41-4e52-a1f9-6c8d2e5b7f76",
+    "target_profil_id": "f9efd8ae-3363-56ae-82ef-163b04708496",
+    "relation_type": "import",
+    "justification": "Relation commerciale Turquie-Maroc cohérente avec textile et habillement et textile et habillement."
+  },
+  {
+    "source_profil_id": "e63f3e4a-4800-5cc9-aab4-16a7f28814a8",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "import",
+    "justification": "Pièces et composants turcs adaptés par fabricant marocain."
+  },
+  {
+    "source_profil_id": "faeb4c93-e07e-58b7-af4e-5604ee829181",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "import",
+    "justification": "Intrants et relais technique pour collecte agricole structurée."
+  },
+  {
+    "source_profil_id": "1e8f4a44-6b75-4c2d-a9e3-7d5c1b8f4044",
+    "target_profil_id": "3eae044a-c815-5e9a-b306-86a77bed8601",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "6d8e7f11-5b46-4c92-a9d3-7c1e4f2a1111",
+    "target_profil_id": "f769610d-d42b-5e62-810a-3a9b9f4de38e",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "7932c625-a431-5613-8d85-d7c62e8f5509",
+    "target_profil_id": "9e2d6f11-8b46-4c7a-9f3e-7a1c5d4e7011",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "7932c625-a431-5613-8d85-d7c62e8f5509",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "7a1d3e44-8b27-4c6f-9d52-3e8f4b2a0344",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "7e4b1c9d-2a58-4f90-b7d6-1c5e8a3f1245",
+    "target_profil_id": "f769610d-d42b-5e62-810a-3a9b9f4de38e",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "8e4a2d91-5f67-4c0d-a4c8-7b1f3e9d6c54",
+    "target_profil_id": "9c6c67af-6045-53c6-adb9-1f27cfcf9134",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "8e4a2d91-5f67-4c0d-a4c8-7b1f3e9d6c54",
+    "target_profil_id": "ce1da2a9-5b90-582c-8b03-21356bd0ebff",
+    "relation_type": "rd",
+    "justification": "Relation commerciale Portugal-Maroc cohérente avec informatique et IT et informatique et IT."
+  },
+  {
+    "source_profil_id": "9e3c1a7f-6b52-4d84-8f17-3c6d2b5e4067",
+    "target_profil_id": "ede1c440-c4ff-5ddc-8afc-51ac7fd4d73e",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "a4c5d9e2-1b74-4e9b-a8c1-9d5a2c7f8b64",
+    "target_profil_id": "bc468094-05c0-5864-a768-defab95d4148",
+    "relation_type": "rd",
+    "justification": "Intégration logicielle et échanges sécurisés pour solutions santé."
+  },
+  {
+    "source_profil_id": "ce1da2a9-5b90-582c-8b03-21356bd0ebff",
+    "target_profil_id": "f769610d-d42b-5e62-810a-3a9b9f4de38e",
+    "relation_type": "rd",
+    "justification": "Couche logicielle ESG et pilotage énergétique communs."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "1f3e6f0a-7c5d-4b98-9d3a-2a6f91c0b4e1",
+    "relation_type": "sous_traitance",
+    "justification": "Continuité entre entreposage, quais, navettes et plans de transport B2B."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "relation_type": "sous_traitance",
+    "justification": "Continuité entre entreposage, quais, navettes et plans de transport B2B."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "7c7b9f2d-6f7e-4c3d-9d9a-2a6a6e0d5f31",
+    "relation_type": "sous_traitance",
+    "justification": "Continuité entre entreposage, quais, navettes et plans de transport B2B."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "9d6a7b11-3c42-4f8d-a1b7-5e2f9c4d7011",
+    "relation_type": "sous_traitance",
+    "justification": "Continuité entre entreposage, quais, navettes et plans de transport B2B."
+  },
+  {
+    "source_profil_id": "12df86dc-4c1b-56a1-b26b-633774eee7c5",
+    "target_profil_id": "c1b7f3d8-9e42-4a6b-8d1f-2c5e7a9b1034",
+    "relation_type": "sous_traitance",
+    "justification": "Capacité transport pour flux industriels préparés en plateforme."
+  },
+  {
+    "source_profil_id": "1b5756ec-c90f-59dd-9de6-2fc7f9f51099",
+    "target_profil_id": "2d4a8c11-7f53-4b9e-a1d6-5c7e2f9a1011",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement et organisation des flux sur chantiers structurés."
+  },
+  {
+    "source_profil_id": "1b5756ec-c90f-59dd-9de6-2fc7f9f51099",
+    "target_profil_id": "3d9a7f77-1c52-4b8e-9f6a-5e2c7d1b7077",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "1b5756ec-c90f-59dd-9de6-2fc7f9f51099",
+    "target_profil_id": "4a6e9b20-c1d8-4f3a-8b57-2e9c6d1f8a87",
+    "relation_type": "sous_traitance",
+    "justification": "Structures et sous-ensembles métalliques pour programmes régionaux."
+  },
+  {
+    "source_profil_id": "1b5756ec-c90f-59dd-9de6-2fc7f9f51099",
+    "target_profil_id": "9d6a7b11-3c42-4f8d-a1b7-5e2f9c4d7011",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement et organisation des flux sur chantiers structurés."
+  },
+  {
+    "source_profil_id": "1b5756ec-c90f-59dd-9de6-2fc7f9f51099",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "1c4e8f22-6a95-4b0e-b3d1-7f5a2c8e8122",
+    "target_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "relation_type": "sous_traitance",
+    "justification": "Continuité entre entreposage, quais, navettes et plans de transport B2B."
+  },
+  {
+    "source_profil_id": "1c5e9b7a-3d64-4f82-a1b9-9e2c6d4f7090",
+    "target_profil_id": "43c67a66-8f3e-5e9e-8d93-3fc5d04518ec",
+    "relation_type": "sous_traitance",
+    "justification": "Supports, pièces et sous-ensembles métalliques pour installations énergétiques."
+  },
+  {
+    "source_profil_id": "1f3e6f0a-7c5d-4b98-9d3a-2a6f91c0b4e1",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Gestion de lots, stockage ou flux contrôlés pour produits alimentaires."
+  },
+  {
+    "source_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "target_profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "relation_type": "sous_traitance",
+    "justification": "Stockage et préparation de lots sensibles pour industriel agroalimentaire."
+  },
+  {
+    "source_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "target_profil_id": "4a2d6b55-8f31-4e7c-b2a4-9c1e7d5f5055",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement et organisation des flux sur chantiers structurés."
+  },
+  {
+    "source_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "target_profil_id": "5e9f2b7c-4a56-4d1e-9b8f-2c6d7a3e1dd1",
+    "relation_type": "sous_traitance",
+    "justification": "Traitement de flux à température contrôlée pour références santé."
+  },
+  {
+    "source_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "target_profil_id": "9c7e3d33-5a21-4f90-8d4b-1f6a2c7b3033",
+    "relation_type": "sous_traitance",
+    "justification": "Gestion de lots, stockage ou flux contrôlés pour produits alimentaires."
+  },
+  {
+    "source_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "target_profil_id": "d8a3f4a1-9a3f-48d1-8a87-1e3d7b7e2c42",
+    "relation_type": "sous_traitance",
+    "justification": "Continuité entre entreposage, quais, navettes et plans de transport B2B."
+  },
+  {
+    "source_profil_id": "24fa5b33-4904-57a3-8c52-d94f1a71d177",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Gestion de lots, stockage ou flux contrôlés pour produits alimentaires."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "4f7b1c99-6d24-4a8e-b2f1-5c9d3e2a5899",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "91b5d6e4-2c18-4f9e-b3d1-5a7c8e2f1bb9",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "281782e7-d219-5ed4-9c09-3b0d6d1af821",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "2d4a8c11-7f53-4b9e-a1d6-5c7e2f9a1011",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Gestion de lots, stockage ou flux contrôlés pour produits alimentaires."
+  },
+  {
+    "source_profil_id": "2d8f6b1a-5c74-4e90-b3a6-8f2d9e4c3056",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "2e8c5f55-4a18-4d92-a6b3-9c1f7e5d1455",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "3a7c1e5d-9f42-4b86-a6d3-5c8e2f4b9023",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "3c1b7e5d-8f24-46d2-bf36-91e7c0a5d243",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "3d9a7b77-5e42-4f1c-9a6e-1b3f8d7a3677",
+    "target_profil_id": "b4c6cdac-a946-526b-b3cc-1ba52a43921a",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "3d9a7f77-1c52-4b8e-9f6a-5e2c7d1b7077",
+    "target_profil_id": "43c67a66-8f3e-5e9e-8d93-3fc5d04518ec",
+    "relation_type": "sous_traitance",
+    "justification": "Supports, pièces et sous-ensembles métalliques pour installations énergétiques."
+  },
+  {
+    "source_profil_id": "3f12b61a-2a6a-44c1-bbf5-6f0c3d8f7e53",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "4a2d6b55-8f31-4e7c-b2a4-9c1e7d5f5055",
+    "target_profil_id": "68a7ca63-48d5-5442-b13c-6257ef1ad3a6",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "4a2d6b55-8f31-4e7c-b2a4-9c1e7d5f5055",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "4b9d2e6c-8f31-4a7d-b5c8-1e3f7a2d5078",
+    "target_profil_id": "68a7ca63-48d5-5442-b13c-6257ef1ad3a6",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "4b9d2e6c-8f31-4a7d-b5c8-1e3f7a2d5078",
+    "target_profil_id": "f3d051d9-92ff-522f-8df8-25da221bcf10",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "4f7b1c99-6d24-4a8e-b2f1-5c9d3e2a5899",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "5f4b9d99-7c24-4e1a-a8f1-6d3e2c7b9099",
+    "target_profil_id": "d584aa78-9b32-5651-852c-24c8f3a7c30d",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "68a7ca63-48d5-5442-b13c-6257ef1ad3a6",
+    "target_profil_id": "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98",
+    "relation_type": "sous_traitance",
+    "justification": "Supports, pièces et sous-ensembles métalliques pour installations énergétiques."
+  },
+  {
+    "source_profil_id": "68a7ca63-48d5-5442-b13c-6257ef1ad3a6",
+    "target_profil_id": "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+    "relation_type": "sous_traitance",
+    "justification": "Supports, pièces et sous-ensembles métalliques pour installations énergétiques."
+  },
+  {
+    "source_profil_id": "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Sous-ensembles mécaniques pour installations énergétiques B2B."
+  },
+  {
+    "source_profil_id": "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Supports, pièces et sous-ensembles métalliques pour installations énergétiques."
+  },
+  {
+    "source_profil_id": "91b5d6e4-2c18-4f9e-b3d1-5a7c8e2f1bb9",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "9d6a7b11-3c42-4f8d-a1b7-5e2f9c4d7011",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Gestion de lots, stockage ou flux contrôlés pour produits alimentaires."
+  },
+  {
+    "source_profil_id": "9f2b4d6c-8a15-4e7f-b2c9-3d6e1a8f0da9",
+    "target_profil_id": "d584aa78-9b32-5651-852c-24c8f3a7c30d",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "9f2b4d6c-8a15-4e7f-b2c9-3d6e1a8f0da9",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole local pour ingrédients alimentaires."
+  },
+  {
+    "source_profil_id": "b4c6cdac-a946-526b-b3cc-1ba52a43921a",
+    "target_profil_id": "b61f8c73-5d2b-4cfd-91ea-7a4c6e9d1f75",
+    "relation_type": "sous_traitance",
+    "justification": "Fourniture et coordination de lots techniques pour chantiers régionaux."
+  },
+  {
+    "source_profil_id": "b4c6cdac-a946-526b-b3cc-1ba52a43921a",
+    "target_profil_id": "e1d9f3c8-7a22-4b7c-9f6d-8c2e4a5b9d97",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "b4c6cdac-a946-526b-b3cc-1ba52a43921a",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "b5c8f1e7-2d34-4a79-9e6b-0f3a7c2d8e65",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "b61f8c73-5d2b-4cfd-91ea-7a4c6e9d1f75",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "b61f8c73-5d2b-4cfd-91ea-7a4c6e9d1f75",
+    "target_profil_id": "f3d051d9-92ff-522f-8df8-25da221bcf10",
+    "relation_type": "sous_traitance",
+    "justification": "Pièces métalliques, structures et sous-ensembles fournis à des chantiers ou lots techniques."
+  },
+  {
+    "source_profil_id": "c1b7f3d8-9e42-4a6b-8d1f-2c5e7a9b1034",
+    "target_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "relation_type": "sous_traitance",
+    "justification": "Gestion de lots, stockage ou flux contrôlés pour produits alimentaires."
+  },
+  {
+    "source_profil_id": "e7184d29-cb95-5a73-ba27-6a6440b0ec2a",
+    "target_profil_id": "febc5f02-9d5c-5281-8508-4d0bbe33a9ba",
+    "relation_type": "sous_traitance",
+    "justification": "Approvisionnement agricole encadré pour transformation ou conditionnement."
+  },
+  {
+    "source_profil_id": "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8",
+    "target_profil_id": "f2a5c6d3-cc2a-5ad8-8270-1b0fcbd84467",
+    "relation_type": "sous_traitance",
+    "justification": "Supports, pièces et sous-ensembles métalliques pour installations énergétiques."
+  }
+]

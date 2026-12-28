@@ -1,0 +1,357 @@
+[
+  {
+    "case_id": "it_technologique_casablanca",
+    "payload": {
+      "offre_id": "accept-it-001",
+      "entites": {
+        "secteur": [
+          {
+            "valeur": "informatique et IT",
+            "score": 0.96
+          }
+        ],
+        "nace": [
+          {
+            "valeur": "62.01",
+            "score": 0.91
+          }
+        ],
+        "certif": [
+          {
+            "valeur": "ISO 27001",
+            "score": 0.88
+          }
+        ],
+        "zone": [
+          {
+            "valeur": "Casablanca",
+            "score": 0.94
+          }
+        ],
+        "taille": [
+          {
+            "valeur": "50-100",
+            "score": 0.79
+          }
+        ],
+        "partenaire": [
+          {
+            "valeur": "partenaire technologique",
+            "score": 0.93
+          }
+        ]
+      }
+    },
+    "relevant_profile_ids": [
+      "7a1d3e44-8b27-4c6f-9d52-3e8f4b2a0344",
+      "a4c5d9e2-1b74-4e9b-a8c1-9d5a2c7f8b64",
+      "8e4a2d91-5f67-4c0d-a4c8-7b1f3e9d6c54",
+      "9e3c1a7f-6b52-4d84-8f17-3c6d2b5e4067",
+      "1e8f4a44-6b75-4c2d-a9e3-7d5c1b8f4044"
+    ],
+    "expected_c3_pass_ids": [
+      "7a1d3e44-8b27-4c6f-9d52-3e8f4b2a0344",
+      "8e4a2d91-5f67-4c0d-a4c8-7b1f3e9d6c54",
+      "9e3c1a7f-6b52-4d84-8f17-3c6d2b5e4067",
+      "a4c5d9e2-1b74-4e9b-a8c1-9d5a2c7f8b64",
+      "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8",
+      "1e8f4a44-6b75-4c2d-a9e3-7d5c1b8f4044",
+      "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+      "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+      "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+      "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98"
+    ],
+    "notes": "Seed synthetic IT validation case derived from the current fixture set."
+  },
+  {
+    "case_id": "agro_distributeur_fes",
+    "payload": {
+      "offre_id": "accept-agro-001",
+      "entites": {
+        "secteur": [
+          {
+            "valeur": "agroalimentaire",
+            "score": 0.96
+          }
+        ],
+        "nace": [
+          {
+            "valeur": "10.39",
+            "score": 0.89
+          }
+        ],
+        "certif": [
+          {
+            "valeur": "Halal certification",
+            "score": 0.87
+          }
+        ],
+        "zone": [
+          {
+            "valeur": "Fès",
+            "score": 0.92
+          }
+        ],
+        "taille": [
+          {
+            "valeur": "20-80",
+            "score": 0.78
+          }
+        ],
+        "partenaire": [
+          {
+            "valeur": "distributeur",
+            "score": 0.91
+          }
+        ]
+      }
+    },
+    "relevant_profile_ids": [
+      "3f12b61a-2a6a-44c1-bbf5-6f0c3d8f7e53",
+      "9c7e3d33-5a21-4f90-8d4b-1f6a2c7b3033"
+    ],
+    "expected_c3_pass_ids": [
+      "3f12b61a-2a6a-44c1-bbf5-6f0c3d8f7e53",
+      "9c7e3d33-5a21-4f90-8d4b-1f6a2c7b3033",
+      "1a5e8d10-7c35-4f9b-a4d6-2e7f1c3b6910"
+    ],
+    "notes": "Seed synthetic agro case. Lower relevance counts are expected until the fixture set is enriched."
+  },
+  {
+    "case_id": "textile_cofabricant_tanger",
+    "payload": {
+      "offre_id": "accept-textile-001",
+      "entites": {
+        "secteur": [
+          {
+            "valeur": "textile et habillement",
+            "score": 0.97
+          }
+        ],
+        "nace": [
+          {
+            "valeur": "14.13",
+            "score": 0.9
+          }
+        ],
+        "certif": [
+          {
+            "valeur": "CE marking",
+            "score": 0.82
+          }
+        ],
+        "zone": [
+          {
+            "valeur": "Tanger",
+            "score": 0.91
+          }
+        ],
+        "taille": [
+          {
+            "valeur": "50-150",
+            "score": 0.79
+          }
+        ],
+        "partenaire": [
+          {
+            "valeur": "co-fabricant",
+            "score": 0.92
+          }
+        ]
+      }
+    },
+    "relevant_profile_ids": [
+      "c8e7a4b5-6f91-4d37-8d84-3b7f2e1c8a86",
+      "d2f7a3c6-9b41-4e52-a1f9-6c8d2e5b7f76",
+      "6f1a8c3d-2e47-4b95-9d62-7a4c1e5f6089",
+      "7b5c1e66-2d48-4f91-a6d5-3e8f2c9a6066"
+    ],
+    "expected_c3_pass_ids": [
+      "c8e7a4b5-6f91-4d37-8d84-3b7f2e1c8a86",
+      "d2f7a3c6-9b41-4e52-a1f9-6c8d2e5b7f76",
+      "6f1a8c3d-2e47-4b95-9d62-7a4c1e5f6089",
+      "7b5c1e66-2d48-4f91-a6d5-3e8f2c9a6066",
+      "5f2b9c33-1d76-4e9a-8c4f-2a7d6e1f9233"
+    ],
+    "notes": "Strong synthetic textile case used to validate the top ranks."
+  },
+  {
+    "case_id": "logistique_fournisseur_casablanca",
+    "payload": {
+      "offre_id": "accept-logistique-001",
+      "entites": {
+        "secteur": [
+          {
+            "valeur": "logistique industrielle",
+            "score": 0.95
+          }
+        ],
+        "nace": [
+          {
+            "valeur": "52.29",
+            "score": 0.87
+          }
+        ],
+        "certif": [
+          {
+            "valeur": "ISO 14001",
+            "score": 0.8
+          }
+        ],
+        "zone": [
+          {
+            "valeur": "Casablanca",
+            "score": 0.94
+          }
+        ],
+        "taille": [
+          {
+            "valeur": "200+",
+            "score": 0.77
+          }
+        ],
+        "partenaire": [
+          {
+            "valeur": "fournisseur",
+            "score": 0.9
+          }
+        ]
+      }
+    },
+    "relevant_profile_ids": [
+      "1f3e6f0a-7c5d-4b98-9d3a-2a6f91c0b4e1",
+      "9d6a7b11-3c42-4f8d-a1b7-5e2f9c4d7011",
+      "d8a3f4a1-9a3f-48d1-8a87-1e3d7b7e2c42"
+    ],
+    "expected_c3_pass_ids": [
+      "1f3e6f0a-7c5d-4b98-9d3a-2a6f91c0b4e1",
+      "9d6a7b11-3c42-4f8d-a1b7-5e2f9c4d7011",
+      "d8a3f4a1-9a3f-48d1-8a87-1e3d7b7e2c42",
+      "5c8d1f3a-6e27-4b90-a5d1-8f2c7e4b1fc1",
+      "c8e7a4b5-6f91-4d37-8d84-3b7f2e1c8a86",
+      "9e2d6f11-8b46-4c7a-9f3e-7a1c5d4e7011",
+      "5f2b9c33-1d76-4e9a-8c4f-2a7d6e1f9233"
+    ],
+    "notes": "Seed synthetic logistics case based on the current manual validation set."
+  },
+  {
+    "case_id": "energie_tech_agadir",
+    "payload": {
+      "offre_id": "accept-energie-tech-001",
+      "entites": {
+        "secteur": [
+          {
+            "valeur": "énergie renouvelable",
+            "score": 0.96
+          }
+        ],
+        "nace": [
+          {
+            "valeur": "35.11",
+            "score": 0.86
+          }
+        ],
+        "certif": [
+          {
+            "valeur": "Bureau Veritas",
+            "score": 0.79
+          }
+        ],
+        "zone": [
+          {
+            "valeur": "Agadir",
+            "score": 0.9
+          }
+        ],
+        "taille": [
+          {
+            "valeur": "80-200",
+            "score": 0.76
+          }
+        ],
+        "partenaire": [
+          {
+            "valeur": "partenaire technologique",
+            "score": 0.89
+          }
+        ]
+      }
+    },
+    "relevant_profile_ids": [
+      "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+      "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+      "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98",
+      "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+      "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8"
+    ],
+    "expected_c3_pass_ids": [
+      "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+      "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98",
+      "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+      "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+      "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8",
+      "8e4a2d91-5f67-4c0d-a4c8-7b1f3e9d6c54",
+      "7a1d3e44-8b27-4c6f-9d52-3e8f4b2a0344"
+    ],
+    "notes": "Seed synthetic renewable-energy case aligned with the current fixture partnership types."
+  },
+  {
+    "case_id": "energie_import_agadir",
+    "payload": {
+      "offre_id": "accept-energie-import-001",
+      "entites": {
+        "secteur": [
+          {
+            "valeur": "énergie renouvelable",
+            "score": 0.96
+          }
+        ],
+        "nace": [
+          {
+            "valeur": "35.11",
+            "score": 0.86
+          }
+        ],
+        "certif": [
+          {
+            "valeur": "CE marking",
+            "score": 0.82
+          }
+        ],
+        "zone": [
+          {
+            "valeur": "Agadir",
+            "score": 0.9
+          }
+        ],
+        "taille": [
+          {
+            "valeur": "40-120",
+            "score": 0.76
+          }
+        ],
+        "partenaire": [
+          {
+            "valeur": "importateur",
+            "score": 0.9
+          }
+        ]
+      }
+    },
+    "relevant_profile_ids": [
+      "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+      "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+      "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8",
+      "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+      "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98"
+    ],
+    "expected_c3_pass_ids": [
+      "8e1f2c88-4a63-4d90-b3e7-2f9a6c5d8088",
+      "6c1e4d88-2f53-4b7d-a5c9-8e4a1f9b4788",
+      "8d2f4a6b-7c51-4e93-b8d4-2f7a1c5e8012",
+      "7d1c5f8a-3e62-45b9-9a04-1f8b3d6e9c98",
+      "f2a4c7d1-8b33-4e2a-a7b5-9d6c1f3e0aa8"
+    ],
+    "notes": "Seed synthetic renewable-energy import case."
+  }
+]

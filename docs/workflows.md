@@ -24,7 +24,7 @@ An explicit document request chooses a document family and builds context from t
 
 ## Marketplace and applications
 
-The product layer keeps enterprise profiles, offers, published listings, applications, documents, and matching runs in SQLite. Authenticated routes check ownership before reading or changing offer-related records. The React routes include offer management, marketplace browsing, application submission, received applications, matching, and documents. These screens are part of the working prototype, but the public portfolio does not expose business records or the private API implementation.
+The product layer keeps enterprise profiles, offers, published listings, applications, documents, and matching runs in SQLite. Authenticated routes check ownership before reading or changing offer-related records. The React routes include offer management, marketplace browsing, application submission, received applications, matching, and documents. The source is included here; runtime business records are excluded.
 
 ## Optional experiments
 
