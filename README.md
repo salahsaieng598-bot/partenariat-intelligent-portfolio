@@ -2,9 +2,9 @@
 
 **A human-guided AI workflow for finding business partners and drafting supporting documents in Morocco.** A French-language assistant turns a partnership need into structured requirements, retrieves candidate companies, and prepares source-backed document drafts for review.
 
-![Offer workspace with a guided conversation and offer summary](docs/screenshots/offer-workspace.png)
+![Home page of Partenariat Intelligent showing the partnership workflow](docs/screenshots/home-page.jpg)
 
-*Real offer-workspace capture from the project's prototype presentation.*
+*The running application's home page, captured locally.*
 
 > **Source scope:** This repository contains the application source, tests, and synthetic matching fixtures. Trained model weights, generated indexes, runtime databases, and the curated legal corpus are distributed separately. A complete local run needs those assets and the required local services.
 
@@ -31,11 +31,27 @@ The prototype makes that sequence inspectable: collect a complete offer, extract
 - **Document workspace:** EBF, RFP, NDA, letters of intent, and other families, with human review before use.
 - **Business workflow:** authenticated enterprise profiles, offers, marketplace listings, applications, and matching history.
 
+![Marketplace showing three published partnership offers with Apply actions](docs/screenshots/marketplace-offers.jpg)
+
+*The Marché page lists three synthetic partnership offers and shows how candidates can open an announcement or apply.*
+
+![Published fruit distribution partnership offer with an Apply button](docs/screenshots/marketplace-offer-detail.jpg)
+
+*A published offer shows its public description, target zone, and application action.*
+
+![Application form for a partnership offer](docs/screenshots/marketplace-apply.jpg)
+
+*The application page presents the offer context and a structured candidate form. No application was submitted for this capture.*
+
+![Offer workspace with a guided conversation and offer summary](docs/screenshots/offer-workspace.png)
+
+*Offer workspace capture from the project's prototype presentation.*
+
 ![Advisory assistant in the local prototype](docs/screenshots/advisory-chat.png)
 
-*Real advisory-chat capture from the project's prototype presentation. The read-only role is visible in the interface.*
+*Advisory-chat capture from the project's prototype presentation. The read-only role is visible in the interface.*
 
-These two images are archived captures from the project presentation. The landing page was also checked in a local browser during source review.
+The home and marketplace images are fresh captures of the running application with synthetic demonstration accounts and offers. The offer-workspace and advisory-chat images are archived presentation captures.
 
 ## System architecture
 
@@ -113,7 +129,7 @@ For a complete Windows run, the verified setup uses Python 3.13, Node 22, npm, O
 
 ## Testing and validation
 
-The source-only review copy passed **546 Python tests and 11 subtests**, with 3 tests skipped. The complete handoff snapshot, with its separate assets, passed 549 tests and 11 subtests. The frontend build passed after dependency updates; `npm audit` reported zero vulnerabilities. The build still reports a non-blocking bundle-size warning. The complete handoff also recorded healthy checks for five APIs, NER inference, matching retrieval, hybrid RAG search, and a source-backed NDA draft with NLI validation. Those are prototype checks, not measured real-world matching quality. The landing page was checked in a local browser during source review.
+The source-only review copy passed **546 Python tests and 11 subtests**, with 3 tests skipped. The complete handoff snapshot, with its separate assets, passed 549 tests and 11 subtests. The frontend build passed after dependency updates; `npm audit` reported zero vulnerabilities. The build still reports a non-blocking bundle-size warning. The complete handoff also recorded healthy checks for five APIs, NER inference, matching retrieval, hybrid RAG search, and a source-backed NDA draft with NLI validation. Those are prototype checks, not measured real-world matching quality. The home, marketplace, offer detail, and application form were checked in a local browser during source review.
 
 ## Engineering challenges and solutions
 
